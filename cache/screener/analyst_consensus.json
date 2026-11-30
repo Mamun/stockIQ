@@ -28,9 +28,9 @@
     "targetLowPrice": 230.0
   },
   "GOOGL": {
-    "recommendationMean": 1.38333,
-    "numberOfAnalystOpinions": 54,
-    "targetMeanPrice": 395.1078,
+    "recommendationMean": 1.38983,
+    "numberOfAnalystOpinions": 53,
+    "targetMeanPrice": 395.01547,
     "targetHighPrice": 500.0,
     "targetLowPrice": 300.0
   },
@@ -933,7 +933,7 @@
   "KR": {
     "recommendationMean": 1.96,
     "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 70.21739,
+    "targetMeanPrice": 70.52174,
     "targetHighPrice": 85.0,
     "targetLowPrice": 57.0
   },
@@ -1696,7 +1696,7 @@
   "ULTA": {
     "recommendationMean": 1.82143,
     "numberOfAnalystOpinions": 25,
-    "targetMeanPrice": 655.56,
+    "targetMeanPrice": 659.96,
     "targetHighPrice": 766.0,
     "targetLowPrice": 500.0
   },
@@ -1764,7 +1764,7 @@
     "targetLowPrice": 109.0
   },
   "EL": {
-    "recommendationMean": 2.23333,
+    "recommendationMean": null,
     "numberOfAnalystOpinions": 28,
     "targetMeanPrice": 116.49286,
     "targetHighPrice": 132.0,
@@ -1913,8 +1913,8 @@
   "PKG": {
     "recommendationMean": null,
     "numberOfAnalystOpinions": 9,
-    "targetMeanPrice": 269.22223,
-    "targetHighPrice": 322.0,
+    "targetMeanPrice": 273.33334,
+    "targetHighPrice": 359.0,
     "targetLowPrice": 170.0
   },
   "BKR": {
@@ -2023,7 +2023,7 @@
     "targetLowPrice": 141.0
   },
   "NNN": {
-    "recommendationMean": 2.88889,
+    "recommendationMean": null,
     "numberOfAnalystOpinions": 16,
     "targetMeanPrice": 45.03125,
     "targetHighPrice": 50.0,
