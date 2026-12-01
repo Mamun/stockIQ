@@ -1,23 +1,23 @@
 {
   "AAPL": {
-    "recommendationMean": 2.17778,
-    "numberOfAnalystOpinions": 39,
-    "targetMeanPrice": 345.6313,
+    "recommendationMean": 2.15909,
+    "numberOfAnalystOpinions": 38,
+    "targetMeanPrice": 347.35843,
     "targetHighPrice": 425.0,
     "targetLowPrice": 250.0
   },
   "MSFT": {
     "recommendationMean": 1.34483,
     "numberOfAnalystOpinions": 54,
-    "targetMeanPrice": 637.3617,
+    "targetMeanPrice": 636.17645,
     "targetHighPrice": 870.0,
     "targetLowPrice": 440.0
   },
   "NVDA": {
     "recommendationMean": 1.66667,
-    "numberOfAnalystOpinions": 59,
-    "targetMeanPrice": 242.4278,
-    "targetHighPrice": 425.0,
+    "numberOfAnalystOpinions": 58,
+    "targetMeanPrice": 239.10759,
+    "targetHighPrice": 369.0,
     "targetLowPrice": 130.0
   },
   "AMZN": {
@@ -29,17 +29,17 @@
   },
   "GOOGL": {
     "recommendationMean": 1.38983,
-    "numberOfAnalystOpinions": 53,
-    "targetMeanPrice": 395.01547,
+    "numberOfAnalystOpinions": 54,
+    "targetMeanPrice": 394.33185,
     "targetHighPrice": 500.0,
     "targetLowPrice": 300.0
   },
   "META": {
     "recommendationMean": 1.41935,
     "numberOfAnalystOpinions": 58,
-    "targetMeanPrice": 842.53656,
+    "targetMeanPrice": 844.2607,
     "targetHighPrice": 1050.0,
-    "targetLowPrice": 650.0
+    "targetLowPrice": 685.0
   },
   "BRK-B": {
     "recommendationMean": 2.75,
@@ -51,33 +51,33 @@
   "LLY": {
     "recommendationMean": 1.64516,
     "numberOfAnalystOpinions": 29,
-    "targetMeanPrice": 1479.3713,
-    "targetHighPrice": 1700.0,
+    "targetMeanPrice": 1482.6472,
+    "targetHighPrice": 1720.0,
     "targetLowPrice": 940.0
   },
   "AVGO": {
     "recommendationMean": 1.28,
     "numberOfAnalystOpinions": 47,
-    "targetMeanPrice": 523.28064,
+    "targetMeanPrice": 522.2168,
     "targetHighPrice": 660.0,
     "targetLowPrice": 398.4699
   },
   "TSLA": {
-    "recommendationMean": 2.22222,
+    "recommendationMean": 2.2,
     "numberOfAnalystOpinions": 41,
-    "targetMeanPrice": 419.05,
+    "targetMeanPrice": 421.97684,
     "targetHighPrice": 600.0,
     "targetLowPrice": 128.11
   },
   "JPM": {
-    "recommendationMean": 2.03846,
-    "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 373.65216,
+    "recommendationMean": 2.0,
+    "numberOfAnalystOpinions": 24,
+    "targetMeanPrice": 374.125,
     "targetHighPrice": 425.0,
     "targetLowPrice": 312.0
   },
   "V": {
-    "recommendationMean": 1.43902,
+    "recommendationMean": 1.47619,
     "numberOfAnalystOpinions": 38,
     "targetMeanPrice": 454.10422,
     "targetHighPrice": 500.0,
@@ -93,28 +93,28 @@
   "XOM": {
     "recommendationMean": 2.42308,
     "numberOfAnalystOpinions": 22,
-    "targetMeanPrice": 184.18182,
+    "targetMeanPrice": 184.40909,
     "targetHighPrice": 213.0,
-    "targetLowPrice": 160.0
+    "targetLowPrice": 162.0
   },
   "MA": {
-    "recommendationMean": 1.47619,
-    "numberOfAnalystOpinions": 39,
-    "targetMeanPrice": 722.72845,
+    "recommendationMean": 1.46512,
+    "numberOfAnalystOpinions": 40,
+    "targetMeanPrice": 724.5353,
     "targetHighPrice": 800.0,
     "targetLowPrice": 550.0
   },
   "HD": {
     "recommendationMean": 1.88889,
     "numberOfAnalystOpinions": 32,
-    "targetMeanPrice": 375.40625,
+    "targetMeanPrice": 375.34375,
     "targetHighPrice": 417.0,
     "targetLowPrice": 310.0
   },
   "PG": {
-    "recommendationMean": 2.12,
+    "recommendationMean": 2.04,
     "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 176.69565,
+    "targetMeanPrice": 177.26086,
     "targetHighPrice": 197.0,
     "targetLowPrice": 151.0
   },
@@ -140,16 +140,16 @@
     "targetLowPrice": 81.0
   },
   "COST": {
-    "recommendationMean": 2.0,
+    "recommendationMean": null,
     "numberOfAnalystOpinions": 36,
-    "targetMeanPrice": 1083.6945,
+    "targetMeanPrice": 1087.8611,
     "targetHighPrice": 1315.0,
     "targetLowPrice": 770.0
   },
   "MRK": {
     "recommendationMean": 1.82143,
     "numberOfAnalystOpinions": 26,
-    "targetMeanPrice": 161.525,
+    "targetMeanPrice": 161.56346,
     "targetHighPrice": 186.0,
     "targetLowPrice": 105.0
   },
@@ -163,23 +163,23 @@
   "CRM": {
     "recommendationMean": 1.69091,
     "numberOfAnalystOpinions": 53,
-    "targetMeanPrice": 282.3666,
+    "targetMeanPrice": 281.23453,
     "targetHighPrice": 475.0,
     "targetLowPrice": 165.0
   },
   "BAC": {
-    "recommendationMean": 1.48,
-    "numberOfAnalystOpinions": 22,
-    "targetMeanPrice": 62.47727,
+    "recommendationMean": 1.53846,
+    "numberOfAnalystOpinions": 23,
+    "targetMeanPrice": 62.1087,
     "targetHighPrice": 71.0,
-    "targetLowPrice": 56.0
+    "targetLowPrice": 54.0
   },
   "AMD": {
     "recommendationMean": 1.33333,
     "numberOfAnalystOpinions": 49,
-    "targetMeanPrice": 649.8857,
+    "targetMeanPrice": 646.82446,
     "targetHighPrice": 1250.0,
-    "targetLowPrice": 525.0
+    "targetLowPrice": 500.0
   },
   "KO": {
     "recommendationMean": 1.69231,
@@ -191,7 +191,7 @@
   "CVX": {
     "recommendationMean": 1.61538,
     "numberOfAnalystOpinions": 24,
-    "targetMeanPrice": 241.625,
+    "targetMeanPrice": 242.29167,
     "targetHighPrice": 272.0,
     "targetLowPrice": 202.0
   },
@@ -212,7 +212,7 @@
   "PFE": {
     "recommendationMean": 2.46429,
     "numberOfAnalystOpinions": 26,
-    "targetMeanPrice": 30.22115,
+    "targetMeanPrice": 30.25962,
     "targetHighPrice": 37.0,
     "targetLowPrice": 25.0
   },
@@ -247,14 +247,14 @@
   "LIN": {
     "recommendationMean": 1.65517,
     "numberOfAnalystOpinions": 27,
-    "targetMeanPrice": 555.8889,
+    "targetMeanPrice": 557.2,
     "targetHighPrice": 601.0,
     "targetLowPrice": 420.0
   },
   "ACN": {
-    "recommendationMean": 2.24138,
-    "numberOfAnalystOpinions": 26,
-    "targetMeanPrice": 237.1573,
+    "recommendationMean": 2.28571,
+    "numberOfAnalystOpinions": 25,
+    "targetMeanPrice": 239.1636,
     "targetHighPrice": 300.0,
     "targetLowPrice": 163.0
   },
@@ -275,7 +275,7 @@
   "AXP": {
     "recommendationMean": 2.13793,
     "numberOfAnalystOpinions": 24,
-    "targetMeanPrice": 363.915,
+    "targetMeanPrice": 363.70667,
     "targetHighPrice": 425.0,
     "targetLowPrice": 329.0
   },
@@ -289,7 +289,7 @@
   "INTC": {
     "recommendationMean": 2.5102,
     "numberOfAnalystOpinions": 43,
-    "targetMeanPrice": 89.90698,
+    "targetMeanPrice": 89.2093,
     "targetHighPrice": 160.0,
     "targetLowPrice": 60.0
   },
@@ -359,7 +359,7 @@
   "INTU": {
     "recommendationMean": 2.14286,
     "numberOfAnalystOpinions": 32,
-    "targetMeanPrice": 356.83344,
+    "targetMeanPrice": 356.20844,
     "targetHighPrice": 670.0,
     "targetLowPrice": 270.0
   },
@@ -371,16 +371,16 @@
     "targetLowPrice": 324.0
   },
   "GS": {
-    "recommendationMean": 2.42308,
+    "recommendationMean": 2.34615,
     "numberOfAnalystOpinions": 21,
-    "targetMeanPrice": 1030.7142,
+    "targetMeanPrice": 1031.1904,
     "targetHighPrice": 1250.0,
     "targetLowPrice": 730.0
   },
   "SPGI": {
-    "recommendationMean": 1.34783,
-    "numberOfAnalystOpinions": 20,
-    "targetMeanPrice": 529.35,
+    "recommendationMean": 1.33333,
+    "numberOfAnalystOpinions": 21,
+    "targetMeanPrice": 530.3333,
     "targetHighPrice": 572.0,
     "targetLowPrice": 500.0
   },
@@ -400,10 +400,10 @@
   },
   "SYK": {
     "recommendationMean": 1.8,
-    "numberOfAnalystOpinions": 27,
-    "targetMeanPrice": 341.48407,
+    "numberOfAnalystOpinions": 28,
+    "targetMeanPrice": 338.7525,
     "targetHighPrice": 410.0,
-    "targetLowPrice": 275.0
+    "targetLowPrice": 265.0
   },
   "PEP": {
     "recommendationMean": 2.76,
@@ -464,8 +464,8 @@
   "DE": {
     "recommendationMean": 1.92,
     "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 699.18176,
-    "targetHighPrice": 830.0,
+    "targetMeanPrice": 701.36,
+    "targetHighPrice": 853.28,
     "targetLowPrice": 590.0
   },
   "BKNG": {
@@ -478,7 +478,7 @@
   "MDT": {
     "recommendationMean": 1.76667,
     "numberOfAnalystOpinions": 26,
-    "targetMeanPrice": 107.73077,
+    "targetMeanPrice": 108.0,
     "targetHighPrice": 121.0,
     "targetLowPrice": 95.0
   },
@@ -497,17 +497,17 @@
     "targetLowPrice": 59.0
   },
   "T": {
-    "recommendationMean": 2.125,
+    "recommendationMean": 2.20833,
     "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 27.58696,
+    "targetMeanPrice": 27.41304,
     "targetHighPrice": 34.0,
-    "targetLowPrice": 20.0
+    "targetLowPrice": 19.0
   },
   "VZ": {
-    "recommendationMean": null,
+    "recommendationMean": 2.25,
     "numberOfAnalystOpinions": 22,
-    "targetMeanPrice": 50.65,
-    "targetHighPrice": 62.0,
+    "targetMeanPrice": 50.10455,
+    "targetHighPrice": 56.0,
     "targetLowPrice": 44.0
   },
   "CL": {
@@ -520,7 +520,7 @@
   "BMY": {
     "recommendationMean": 2.5,
     "numberOfAnalystOpinions": 24,
-    "targetMeanPrice": 65.29167,
+    "targetMeanPrice": 65.375,
     "targetHighPrice": 80.0,
     "targetLowPrice": 40.0
   },
@@ -553,9 +553,9 @@
     "targetLowPrice": 380.0
   },
   "MCO": {
-    "recommendationMean": 1.70833,
-    "numberOfAnalystOpinions": 21,
-    "targetMeanPrice": 553.6667,
+    "recommendationMean": 1.68,
+    "numberOfAnalystOpinions": 22,
+    "targetMeanPrice": 555.7727,
     "targetHighPrice": 600.0,
     "targetLowPrice": 480.0
   },
@@ -604,7 +604,7 @@
   "COF": {
     "recommendationMean": 1.5,
     "numberOfAnalystOpinions": 22,
-    "targetMeanPrice": 252.60727,
+    "targetMeanPrice": 252.38,
     "targetHighPrice": 290.0,
     "targetLowPrice": 213.36
   },
@@ -639,7 +639,7 @@
   "KLAC": {
     "recommendationMean": 1.75862,
     "numberOfAnalystOpinions": 26,
-    "targetMeanPrice": 218.26923,
+    "targetMeanPrice": 216.15385,
     "targetHighPrice": 275.0,
     "targetLowPrice": 145.0
   },
@@ -660,7 +660,7 @@
   "MU": {
     "recommendationMean": 1.36735,
     "numberOfAnalystOpinions": 45,
-    "targetMeanPrice": 1529.6888,
+    "targetMeanPrice": 1503.0222,
     "targetHighPrice": 3000.0,
     "targetLowPrice": 361.0
   },
@@ -688,9 +688,9 @@
   "MRVL": {
     "recommendationMean": 1.39535,
     "numberOfAnalystOpinions": 39,
-    "targetMeanPrice": 292.58282,
+    "targetMeanPrice": 285.9418,
     "targetHighPrice": 450.0,
-    "targetLowPrice": 175.0
+    "targetLowPrice": 170.0
   },
   "QCOM": {
     "recommendationMean": 2.62162,
@@ -700,11 +700,11 @@
     "targetLowPrice": 100.0
   },
   "WFC": {
-    "recommendationMean": 1.77778,
-    "numberOfAnalystOpinions": 24,
-    "targetMeanPrice": 97.375,
+    "recommendationMean": 1.82143,
+    "numberOfAnalystOpinions": 25,
+    "targetMeanPrice": 96.64,
     "targetHighPrice": 108.0,
-    "targetLowPrice": 88.0
+    "targetLowPrice": 79.0
   },
   "SCHW": {
     "recommendationMean": 1.79167,
@@ -758,7 +758,7 @@
   "PGR": {
     "recommendationMean": 2.64,
     "numberOfAnalystOpinions": 21,
-    "targetMeanPrice": 234.2381,
+    "targetMeanPrice": 233.2381,
     "targetHighPrice": 265.0,
     "targetLowPrice": 194.0
   },
@@ -847,7 +847,7 @@
     "targetLowPrice": 430.0
   },
   "SLB": {
-    "recommendationMean": 1.5,
+    "recommendationMean": 1.53333,
     "numberOfAnalystOpinions": 29,
     "targetMeanPrice": 62.2069,
     "targetHighPrice": 71.0,
@@ -863,14 +863,14 @@
   "EW": {
     "recommendationMean": 1.53333,
     "numberOfAnalystOpinions": 27,
-    "targetMeanPrice": 114.01519,
+    "targetMeanPrice": 114.20037,
     "targetHighPrice": 126.0,
     "targetLowPrice": 84.0
   },
   "NSC": {
     "recommendationMean": 2.57143,
     "numberOfAnalystOpinions": 18,
-    "targetMeanPrice": 355.77777,
+    "targetMeanPrice": 355.72223,
     "targetHighPrice": 400.0,
     "targetLowPrice": 297.0
   },
@@ -926,14 +926,14 @@
   "DG": {
     "recommendationMean": 2.3125,
     "numberOfAnalystOpinions": 30,
-    "targetMeanPrice": 143.56667,
+    "targetMeanPrice": 143.9,
     "targetHighPrice": 178.0,
     "targetLowPrice": 90.0
   },
   "KR": {
     "recommendationMean": 1.96,
     "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 70.52174,
+    "targetMeanPrice": 70.95652,
     "targetHighPrice": 85.0,
     "targetLowPrice": 57.0
   },
@@ -1017,19 +1017,19 @@
   "WDC": {
     "recommendationMean": 1.5,
     "numberOfAnalystOpinions": 24,
-    "targetMeanPrice": 591.0833,
+    "targetMeanPrice": 577.3333,
     "targetHighPrice": 900.0,
     "targetLowPrice": 300.0
   },
   "STX": {
     "recommendationMean": 1.42308,
     "numberOfAnalystOpinions": 24,
-    "targetMeanPrice": 1004.4167,
+    "targetMeanPrice": 987.3333,
     "targetHighPrice": 1588.0,
     "targetLowPrice": 520.0
   },
   "HPQ": {
-    "recommendationMean": 3.44444,
+    "recommendationMean": 3.5,
     "numberOfAnalystOpinions": 17,
     "targetMeanPrice": 27.55294,
     "targetHighPrice": 33.4,
@@ -1038,7 +1038,7 @@
   "DELL": {
     "recommendationMean": 1.82759,
     "numberOfAnalystOpinions": 25,
-    "targetMeanPrice": 493.96,
+    "targetMeanPrice": 476.16,
     "targetHighPrice": 700.0,
     "targetLowPrice": 325.0
   },
@@ -1059,7 +1059,7 @@
   "EOG": {
     "recommendationMean": 2.40625,
     "numberOfAnalystOpinions": 29,
-    "targetMeanPrice": 167.58621,
+    "targetMeanPrice": 167.6207,
     "targetHighPrice": 200.0,
     "targetLowPrice": 147.0
   },
@@ -1121,8 +1121,8 @@
   },
   "EQT": {
     "recommendationMean": 1.5,
-    "numberOfAnalystOpinions": 22,
-    "targetMeanPrice": 66.5,
+    "numberOfAnalystOpinions": 23,
+    "targetMeanPrice": 66.52174,
     "targetHighPrice": 77.0,
     "targetLowPrice": 52.0
   },
@@ -1143,7 +1143,7 @@
   "SO": {
     "recommendationMean": 2.56522,
     "numberOfAnalystOpinions": 20,
-    "targetMeanPrice": 97.225,
+    "targetMeanPrice": 97.275,
     "targetHighPrice": 115.0,
     "targetLowPrice": 74.0
   },
@@ -1185,7 +1185,7 @@
   "WEC": {
     "recommendationMean": 2.45,
     "numberOfAnalystOpinions": 18,
-    "targetMeanPrice": 119.36111,
+    "targetMeanPrice": 119.91667,
     "targetHighPrice": 131.0,
     "targetLowPrice": 108.0
   },
@@ -1206,7 +1206,7 @@
   "SPG": {
     "recommendationMean": 2.47619,
     "numberOfAnalystOpinions": 19,
-    "targetMeanPrice": 235.23685,
+    "targetMeanPrice": 237.28947,
     "targetHighPrice": 275.0,
     "targetLowPrice": 207.0
   },
@@ -1232,7 +1232,7 @@
     "targetLowPrice": 1100.0
   },
   "PSA": {
-    "recommendationMean": 2.5,
+    "recommendationMean": 2.54545,
     "numberOfAnalystOpinions": 18,
     "targetMeanPrice": 344.3889,
     "targetHighPrice": 392.0,
@@ -1241,14 +1241,14 @@
   "WELL": {
     "recommendationMean": 1.54545,
     "numberOfAnalystOpinions": 22,
-    "targetMeanPrice": 265.45456,
+    "targetMeanPrice": 266.68182,
     "targetHighPrice": 292.0,
     "targetLowPrice": 230.0
   },
   "DLR": {
     "recommendationMean": 1.41176,
     "numberOfAnalystOpinions": 33,
-    "targetMeanPrice": 224.0,
+    "targetMeanPrice": 223.69698,
     "targetHighPrice": 250.0,
     "targetLowPrice": 190.0
   },
@@ -1276,7 +1276,7 @@
   "EXR": {
     "recommendationMean": 2.19048,
     "numberOfAnalystOpinions": 20,
-    "targetMeanPrice": 162.85,
+    "targetMeanPrice": 163.1,
     "targetHighPrice": 178.0,
     "targetLowPrice": 140.0
   },
@@ -1325,14 +1325,14 @@
   "DAL": {
     "recommendationMean": 1.32,
     "numberOfAnalystOpinions": 24,
-    "targetMeanPrice": 101.65,
+    "targetMeanPrice": 101.85833,
     "targetHighPrice": 125.0,
     "targetLowPrice": 53.0
   },
   "UAL": {
     "recommendationMean": 1.32,
     "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 151.30435,
+    "targetMeanPrice": 151.52174,
     "targetHighPrice": 203.0,
     "targetLowPrice": 98.0
   },
@@ -1346,14 +1346,14 @@
   "SNOW": {
     "recommendationMean": 1.39216,
     "numberOfAnalystOpinions": 47,
-    "targetMeanPrice": 428.5534,
+    "targetMeanPrice": 425.70233,
     "targetHighPrice": 540.0,
     "targetLowPrice": 280.0
   },
   "MDB": {
     "recommendationMean": 1.53659,
     "numberOfAnalystOpinions": 38,
-    "targetMeanPrice": 449.13422,
+    "targetMeanPrice": 445.45,
     "targetHighPrice": 560.0,
     "targetLowPrice": 335.0
   },
@@ -1414,16 +1414,16 @@
     "targetLowPrice": 347.0
   },
   "PLTR": {
-    "recommendationMean": 1.76471,
-    "numberOfAnalystOpinions": 29,
-    "targetMeanPrice": 221.92654,
-    "targetHighPrice": 273.0,
+    "recommendationMean": 1.72222,
+    "numberOfAnalystOpinions": 31,
+    "targetMeanPrice": 223.06032,
+    "targetHighPrice": 274.0,
     "targetLowPrice": 80.0
   },
   "CRWD": {
-    "recommendationMean": 1.61224,
+    "recommendationMean": 1.57143,
     "numberOfAnalystOpinions": 48,
-    "targetMeanPrice": 249.42021,
+    "targetMeanPrice": 248.5875,
     "targetHighPrice": 320.0,
     "targetLowPrice": 174.0
   },
@@ -1444,44 +1444,44 @@
   "WDAY": {
     "recommendationMean": 2.28571,
     "numberOfAnalystOpinions": 37,
-    "targetMeanPrice": 201.65865,
+    "targetMeanPrice": 201.38838,
     "targetHighPrice": 275.0,
     "targetLowPrice": 92.0
   },
   "FTNT": {
-    "recommendationMean": 2.88372,
+    "recommendationMean": null,
     "numberOfAnalystOpinions": 37,
     "targetMeanPrice": 144.68297,
     "targetHighPrice": 190.0,
     "targetLowPrice": 110.0
   },
   "ZS": {
-    "recommendationMean": 2.13953,
-    "numberOfAnalystOpinions": 40,
-    "targetMeanPrice": 256.4585,
+    "recommendationMean": 2.11628,
+    "numberOfAnalystOpinions": 39,
+    "targetMeanPrice": 256.52155,
     "targetHighPrice": 340.0,
     "targetLowPrice": 170.0
   },
   "COIN": {
-    "recommendationMean": 1.92308,
+    "recommendationMean": 1.87179,
     "numberOfAnalystOpinions": 36,
-    "targetMeanPrice": 188.37944,
+    "targetMeanPrice": 187.74055,
     "targetHighPrice": 280.0,
     "targetLowPrice": 110.0
   },
   "PYPL": {
-    "recommendationMean": 2.97727,
-    "numberOfAnalystOpinions": 34,
-    "targetMeanPrice": 57.45147,
+    "recommendationMean": 2.97778,
+    "numberOfAnalystOpinions": 35,
+    "targetMeanPrice": 57.18143,
     "targetHighPrice": 80.0,
     "targetLowPrice": 36.0
   },
   "ABNB": {
     "recommendationMean": 1.88372,
     "numberOfAnalystOpinions": 39,
-    "targetMeanPrice": 205.8764,
+    "targetMeanPrice": 207.10718,
     "targetHighPrice": 245.0,
-    "targetLowPrice": 147.0
+    "targetLowPrice": 161.0
   },
   "TEAM": {
     "recommendationMean": 1.52941,
@@ -1493,7 +1493,7 @@
   "TTD": {
     "recommendationMean": 3.05714,
     "numberOfAnalystOpinions": 30,
-    "targetMeanPrice": 15.01667,
+    "targetMeanPrice": 15.08333,
     "targetHighPrice": 20.0,
     "targetLowPrice": 8.0
   },
@@ -1507,7 +1507,7 @@
   "TMUS": {
     "recommendationMean": 1.60714,
     "numberOfAnalystOpinions": 25,
-    "targetMeanPrice": 226.24,
+    "targetMeanPrice": 224.72,
     "targetHighPrice": 296.0,
     "targetLowPrice": 169.0
   },
@@ -1519,7 +1519,7 @@
     "targetLowPrice": 87.0
   },
   "FISV": {
-    "recommendationMean": 2.76923,
+    "recommendationMean": 2.775,
     "numberOfAnalystOpinions": 28,
     "targetMeanPrice": 66.00286,
     "targetHighPrice": 106.0,
@@ -1577,14 +1577,14 @@
   "DXCM": {
     "recommendationMean": 1.34483,
     "numberOfAnalystOpinions": 26,
-    "targetMeanPrice": 98.57692,
+    "targetMeanPrice": 99.15385,
     "targetHighPrice": 120.0,
     "targetLowPrice": 79.0
   },
   "BIIB": {
     "recommendationMean": 1.80556,
     "numberOfAnalystOpinions": 32,
-    "targetMeanPrice": 269.1978,
+    "targetMeanPrice": 269.4478,
     "targetHighPrice": 350.0,
     "targetLowPrice": 175.0
   },
@@ -1596,10 +1596,10 @@
     "targetLowPrice": 470.0
   },
   "GEHC": {
-    "recommendationMean": 1.86364,
-    "numberOfAnalystOpinions": 20,
-    "targetMeanPrice": 88.25,
-    "targetHighPrice": 100.0,
+    "recommendationMean": 1.82609,
+    "numberOfAnalystOpinions": 21,
+    "targetMeanPrice": 88.83,
+    "targetHighPrice": 100.43,
     "targetLowPrice": 75.0
   },
   "MTD": {
@@ -1624,18 +1624,18 @@
     "targetLowPrice": 447.0
   },
   "TROW": {
-    "recommendationMean": 3.46667,
+    "recommendationMean": null,
     "numberOfAnalystOpinions": 14,
     "targetMeanPrice": 104.57143,
     "targetHighPrice": 116.0,
     "targetLowPrice": 89.0
   },
   "SYF": {
-    "recommendationMean": 1.95652,
+    "recommendationMean": 2.04348,
     "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 87.0,
+    "targetMeanPrice": 86.34783,
     "targetHighPrice": 103.0,
-    "targetLowPrice": 76.0
+    "targetLowPrice": 63.0
   },
   "CBOE": {
     "recommendationMean": 2.72222,
@@ -1680,9 +1680,9 @@
     "targetLowPrice": 25.0
   },
   "GPN": {
-    "recommendationMean": 2.21622,
-    "numberOfAnalystOpinions": 33,
-    "targetMeanPrice": 109.30303,
+    "recommendationMean": 2.18421,
+    "numberOfAnalystOpinions": 34,
+    "targetMeanPrice": 109.61765,
     "targetHighPrice": 194.0,
     "targetLowPrice": 70.0
   },
@@ -1696,7 +1696,7 @@
   "ULTA": {
     "recommendationMean": 1.82143,
     "numberOfAnalystOpinions": 25,
-    "targetMeanPrice": 659.96,
+    "targetMeanPrice": 663.8,
     "targetHighPrice": 766.0,
     "targetLowPrice": 500.0
   },
@@ -1717,7 +1717,7 @@
   "WSM": {
     "recommendationMean": 2.125,
     "numberOfAnalystOpinions": 21,
-    "targetMeanPrice": 248.19048,
+    "targetMeanPrice": 247.95238,
     "targetHighPrice": 287.0,
     "targetLowPrice": 160.0
   },
@@ -1759,7 +1759,7 @@
   "STZ": {
     "recommendationMean": 2.04,
     "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 154.1739,
+    "targetMeanPrice": 154.6087,
     "targetHighPrice": 209.0,
     "targetLowPrice": 109.0
   },
@@ -1808,19 +1808,19 @@
   "OTIS": {
     "recommendationMean": 2.4,
     "numberOfAnalystOpinions": 13,
-    "targetMeanPrice": 86.30769,
-    "targetHighPrice": 96.0,
+    "targetMeanPrice": 87.07692,
+    "targetHighPrice": 100.0,
     "targetLowPrice": 73.0
   },
   "ROK": {
     "recommendationMean": 2.28571,
     "numberOfAnalystOpinions": 25,
-    "targetMeanPrice": 446.08,
+    "targetMeanPrice": 446.2,
     "targetHighPrice": 520.0,
     "targetLowPrice": 295.0
   },
   "IR": {
-    "recommendationMean": 1.85714,
+    "recommendationMean": null,
     "numberOfAnalystOpinions": 13,
     "targetMeanPrice": 95.84923,
     "targetHighPrice": 113.0,
@@ -1906,16 +1906,16 @@
   "MOS": {
     "recommendationMean": 2.5,
     "numberOfAnalystOpinions": 18,
-    "targetMeanPrice": 25.16667,
+    "targetMeanPrice": 24.88889,
     "targetHighPrice": 35.0,
     "targetLowPrice": 18.0
   },
   "PKG": {
-    "recommendationMean": null,
+    "recommendationMean": 1.8,
     "numberOfAnalystOpinions": 9,
-    "targetMeanPrice": 273.33334,
+    "targetMeanPrice": 277.22223,
     "targetHighPrice": 359.0,
-    "targetLowPrice": 170.0
+    "targetLowPrice": 205.0
   },
   "BKR": {
     "recommendationMean": 1.56,
@@ -1955,7 +1955,7 @@
   "APA": {
     "recommendationMean": 2.57143,
     "numberOfAnalystOpinions": 26,
-    "targetMeanPrice": 50.34615,
+    "targetMeanPrice": 50.23077,
     "targetHighPrice": 62.0,
     "targetLowPrice": 41.0
   },
@@ -1974,16 +1974,16 @@
     "targetLowPrice": 46.0
   },
   "NRG": {
-    "recommendationMean": 1.4375,
-    "numberOfAnalystOpinions": 16,
-    "targetMeanPrice": 156.625,
+    "recommendationMean": 1.41176,
+    "numberOfAnalystOpinions": 17,
+    "targetMeanPrice": 155.94118,
     "targetHighPrice": 221.0,
     "targetLowPrice": 104.0
   },
   "AEE": {
     "recommendationMean": 1.89474,
     "numberOfAnalystOpinions": 18,
-    "targetMeanPrice": 117.98333,
+    "targetMeanPrice": 118.59444,
     "targetHighPrice": 127.7,
     "targetLowPrice": 104.0
   },
@@ -1997,12 +1997,12 @@
   "VTR": {
     "recommendationMean": 1.56522,
     "numberOfAnalystOpinions": 22,
-    "targetMeanPrice": 99.81818,
+    "targetMeanPrice": 100.18182,
     "targetHighPrice": 113.0,
     "targetLowPrice": 90.0
   },
   "KIM": {
-    "recommendationMean": 2.33333,
+    "recommendationMean": 2.41667,
     "numberOfAnalystOpinions": 22,
     "targetMeanPrice": 26.71591,
     "targetHighPrice": 30.0,
@@ -2058,9 +2058,9 @@
     "targetLowPrice": 169.0
   },
   "CEG": {
-    "recommendationMean": 1.64,
+    "recommendationMean": 1.72,
     "numberOfAnalystOpinions": 23,
-    "targetMeanPrice": 339.68,
+    "targetMeanPrice": 337.8626,
     "targetHighPrice": 399.0,
     "targetLowPrice": 240.0
   },
@@ -2079,16 +2079,16 @@
     "targetLowPrice": 16.0
   },
   "RBLX": {
-    "recommendationMean": 2.37143,
+    "recommendationMean": 2.31429,
     "numberOfAnalystOpinions": 34,
-    "targetMeanPrice": 50.53353,
+    "targetMeanPrice": 51.18059,
     "targetHighPrice": 80.0,
     "targetLowPrice": 33.0
   },
   "LYFT": {
     "recommendationMean": 2.52273,
     "numberOfAnalystOpinions": 36,
-    "targetMeanPrice": 19.39667,
+    "targetMeanPrice": 19.42444,
     "targetHighPrice": 30.0,
     "targetLowPrice": 14.0
   },
