@@ -32,7 +32,7 @@
     "profitMargins": 0.50031,
     "revenueGrowth": 0.247,
     "debtToEquity": 22.187,
-    "earningsGrowth": -0.253
+    "earningsGrowth": -0.262
   },
   "META": {
     "returnOnEquity": 0.32264,
@@ -136,7 +136,7 @@
     "returnOnEquity": 0.20552999,
     "profitMargins": 0.02802,
     "revenueGrowth": 0.052,
-    "debtToEquity": 76.013,
+    "debtToEquity": 77.307,
     "earningsGrowth": -0.195
   },
   "COST": {
@@ -161,11 +161,11 @@
     "earningsGrowth": 0.545
   },
   "CRM": {
-    "returnOnEquity": 0.19381,
-    "profitMargins": 0.2199,
-    "revenueGrowth": 0.108,
-    "debtToEquity": 110.417,
-    "earningsGrowth": 1.189
+    "returnOnEquity": 0.19033001,
+    "profitMargins": 0.21209998,
+    "revenueGrowth": 0.134,
+    "debtToEquity": 103.174,
+    "earningsGrowth": 0.128
   },
   "BAC": {
     "returnOnEquity": 0.1073,
@@ -476,10 +476,10 @@
     "earningsGrowth": 0.068
   },
   "MDT": {
-    "returnOnEquity": null,
+    "returnOnEquity": 0.13909,
     "profitMargins": 0.17548999,
     "revenueGrowth": 0.045,
-    "debtToEquity": 55.365,
+    "debtToEquity": 57.624,
     "earningsGrowth": 1.056
   },
   "NEE": {
@@ -686,11 +686,11 @@
     "earningsGrowth": 1.125
   },
   "MRVL": {
-    "returnOnEquity": 0.16523,
-    "profitMargins": 0.27934998,
-    "revenueGrowth": 0.365,
-    "debtToEquity": 28.525,
-    "earningsGrowth": 0.5
+    "returnOnEquity": 0.08645,
+    "profitMargins": 0.13595,
+    "revenueGrowth": 0.521,
+    "debtToEquity": 27.78,
+    "earningsGrowth": -0.659
   },
   "QCOM": {
     "returnOnEquity": 0.52814996,
@@ -924,18 +924,18 @@
     "earningsGrowth": 0.755
   },
   "DG": {
-    "returnOnEquity": 0.19692,
-    "profitMargins": 0.03903,
-    "revenueGrowth": 0.052,
-    "debtToEquity": 169.811,
-    "earningsGrowth": 0.333
+    "returnOnEquity": 0.20108,
+    "profitMargins": 0.03963,
+    "revenueGrowth": 0.045,
+    "debtToEquity": 170.392,
+    "earningsGrowth": 0.164
   },
   "KR": {
-    "returnOnEquity": 0.14442,
-    "profitMargins": 0.0072600003,
-    "revenueGrowth": 0.02,
-    "debtToEquity": 413.24,
-    "earningsGrowth": 0.153
+    "returnOnEquity": 0.48894,
+    "profitMargins": 0.02039,
+    "revenueGrowth": 0.03,
+    "debtToEquity": 449.701,
+    "earningsGrowth": null
   },
   "CVS": {
     "returnOnEquity": 0.14364,
@@ -1032,8 +1032,8 @@
     "returnOnEquity": 26.795582,
     "profitMargins": 0.04006,
     "revenueGrowth": 0.093,
-    "debtToEquity": 1759.962,
-    "earningsGrowth": 0.011
+    "debtToEquity": 1975.901,
+    "earningsGrowth": 0.005
   },
   "DELL": {
     "returnOnEquity": null,
@@ -1344,25 +1344,25 @@
     "earningsGrowth": null
   },
   "SNOW": {
-    "returnOnEquity": -0.48063,
-    "profitMargins": -0.20071,
-    "revenueGrowth": 0.351,
-    "debtToEquity": 128.57,
+    "returnOnEquity": -0.58230996,
+    "profitMargins": -0.17216998,
+    "revenueGrowth": 0.431,
+    "debtToEquity": 486.255,
     "earningsGrowth": null
   },
   "MDB": {
-    "returnOnEquity": 0.01989,
-    "profitMargins": 0.02116,
-    "revenueGrowth": 0.305,
-    "debtToEquity": 1.846,
+    "returnOnEquity": 0.04158,
+    "profitMargins": 0.04151,
+    "revenueGrowth": 0.244,
+    "debtToEquity": 1.707,
     "earningsGrowth": null
   },
   "VEEV": {
-    "returnOnEquity": 0.14425,
-    "profitMargins": 0.29345,
-    "revenueGrowth": 0.176,
-    "debtToEquity": 2.041,
-    "earningsGrowth": 0.395
+    "returnOnEquity": 0.1428,
+    "profitMargins": 0.30083,
+    "revenueGrowth": 0.175,
+    "debtToEquity": 1.82,
+    "earningsGrowth": 0.3
   },
   "HUBS": {
     "returnOnEquity": 0.12246,
@@ -1459,7 +1459,7 @@
     "returnOnEquity": -0.03308,
     "profitMargins": -0.02248,
     "revenueGrowth": 0.205,
-    "debtToEquity": 66.233,
+    "debtToEquity": 66.734,
     "earningsGrowth": null
   },
   "COIN": {
@@ -1498,11 +1498,11 @@
     "earningsGrowth": -0.652
   },
   "OKTA": {
-    "returnOnEquity": 0.043130003,
-    "profitMargins": 0.09632,
-    "revenueGrowth": 0.106,
-    "debtToEquity": 0.76,
-    "earningsGrowth": 0.757
+    "returnOnEquity": 0.05355,
+    "profitMargins": 0.11817,
+    "revenueGrowth": 0.124,
+    "debtToEquity": 0.721,
+    "earningsGrowth": 1.792
   },
   "TMUS": {
     "returnOnEquity": 0.19354,
@@ -1533,11 +1533,11 @@
     "earningsGrowth": 5.813
   },
   "NTAP": {
-    "returnOnEquity": 1.14818,
-    "profitMargins": 0.19184999,
-    "revenueGrowth": 0.299,
-    "debtToEquity": 169.498,
-    "earningsGrowth": 0.635
+    "returnOnEquity": 1.18636,
+    "profitMargins": 0.19609,
+    "revenueGrowth": 0.349,
+    "debtToEquity": 153.144,
+    "earningsGrowth": 0.503
   },
   "PSTG": {
     "returnOnEquity": null,
@@ -1694,11 +1694,11 @@
     "earningsGrowth": -0.062
   },
   "ULTA": {
-    "returnOnEquity": 0.46117002,
-    "profitMargins": 0.0934,
-    "revenueGrowth": 0.089,
-    "debtToEquity": 95.472,
-    "earningsGrowth": 0.133
+    "returnOnEquity": 0.47666,
+    "profitMargins": 0.093389995,
+    "revenueGrowth": 0.078,
+    "debtToEquity": 116.988,
+    "earningsGrowth": 0.148
   },
   "YUM": {
     "returnOnEquity": null,
@@ -1785,11 +1785,11 @@
     "earningsGrowth": 0.059
   },
   "HRL": {
-    "returnOnEquity": 0.042930003,
-    "profitMargins": 0.028210001,
-    "revenueGrowth": -0.024,
-    "debtToEquity": 36.326,
-    "earningsGrowth": -0.672
+    "returnOnEquity": 0.06387,
+    "profitMargins": 0.04192,
+    "revenueGrowth": -0.026,
+    "debtToEquity": 37.915,
+    "earningsGrowth": null
   },
   "TT": {
     "returnOnEquity": 0.36938998,
