@@ -5,15 +5,15 @@
     "trailingPE": 38.49332,
     "earningsGrowth": 0.141,
     "revenueGrowth": 0.117,
-    "pegRatio": 3.86
+    "pegRatio": 3.9
   },
   "MSFT": {
-    "forwardPE": 19.2601,
-    "forwardEps": 24.22781,
+    "forwardPE": 19.279236,
+    "forwardEps": 24.20376,
     "trailingPE": 24.354385,
     "earningsGrowth": 0.323,
     "revenueGrowth": 0.188,
-    "pegRatio": 1.45
+    "pegRatio": 1.48
   },
   "NVDA": {
     "forwardPE": 8.523114,
@@ -26,26 +26,26 @@
   "AMZN": {
     "forwardPE": 25.084734,
     "forwardEps": 10.93135,
-    "trailingPE": 22.203238,
+    "trailingPE": 22.16734,
     "earningsGrowth": -0.031,
     "revenueGrowth": 0.121,
-    "pegRatio": 0.59
+    "pegRatio": 0.6
   },
   "GOOGL": {
-    "forwardPE": 19.02212,
-    "forwardEps": 15.39839,
-    "trailingPE": 15.153131,
+    "forwardPE": 18.938486,
+    "forwardEps": 15.46639,
+    "trailingPE": 15.311553,
     "earningsGrowth": -0.262,
     "revenueGrowth": 0.247,
     "pegRatio": 0.51
   },
   "META": {
-    "forwardPE": 20.723978,
-    "forwardEps": 35.55736,
+    "forwardPE": 20.72362,
+    "forwardEps": 35.55798,
     "trailingPE": 25.14125,
     "earningsGrowth": 2.648,
     "revenueGrowth": 0.261,
-    "pegRatio": 1.54
+    "pegRatio": 1.58
   },
   "BRK-B": {
     "forwardPE": 25.763678,
@@ -53,7 +53,7 @@
     "trailingPE": 16.452282,
     "earningsGrowth": -0.276,
     "revenueGrowth": 0.112,
-    "pegRatio": 1.33
+    "pegRatio": 1.35
   },
   "LLY": {
     "forwardPE": 26.524265,
@@ -61,7 +61,7 @@
     "trailingPE": 43.81078,
     "earningsGrowth": 0.163,
     "revenueGrowth": 0.386,
-    "pegRatio": 1.18
+    "pegRatio": 1.21
   },
   "AVGO": {
     "forwardPE": 12.930826,
@@ -72,12 +72,12 @@
     "pegRatio": 0.97
   },
   "TSLA": {
-    "forwardPE": 182.15903,
-    "forwardEps": 2.16031,
-    "trailingPE": 432.43954,
+    "forwardPE": 181.76527,
+    "forwardEps": 2.16499,
+    "trailingPE": 437.24445,
     "earningsGrowth": -0.436,
     "revenueGrowth": -0.002,
-    "pegRatio": 38.59
+    "pegRatio": 38.79
   },
   "JPM": {
     "forwardPE": 12.167303,
@@ -85,15 +85,15 @@
     "trailingPE": 13.066275,
     "earningsGrowth": 0.099,
     "revenueGrowth": 0.102,
-    "pegRatio": 1.5
+    "pegRatio": 1.53
   },
   "V": {
-    "forwardPE": 26.087059,
-    "forwardEps": 17.15065,
-    "trailingPE": 35.936546,
+    "forwardPE": 26.114573,
+    "forwardEps": 17.13258,
+    "trailingPE": 36.315746,
     "earningsGrowth": 0.219,
     "revenueGrowth": 0.132,
-    "pegRatio": 2.07
+    "pegRatio": 2.14
   },
   "UNH": {
     "forwardPE": 14.82387,
@@ -101,31 +101,31 @@
     "trailingPE": 19.997147,
     "earningsGrowth": 0.761,
     "revenueGrowth": -0.004,
-    "pegRatio": 11.85
+    "pegRatio": 11.91
   },
   "XOM": {
     "forwardPE": 13.147202,
     "forwardEps": 12.18206,
-    "trailingPE": 16.194136,
+    "trailingPE": 16.477365,
     "earningsGrowth": 1.114,
     "revenueGrowth": 0.326,
-    "pegRatio": 0.29
+    "pegRatio": 0.3
   },
   "MA": {
-    "forwardPE": 29.562632,
-    "forwardEps": 23.18772,
+    "forwardPE": 29.568394,
+    "forwardEps": 23.1832,
     "trailingPE": 35.870747,
     "earningsGrowth": 0.217,
     "revenueGrowth": 0.14,
-    "pegRatio": 1.85
+    "pegRatio": 1.92
   },
   "HD": {
-    "forwardPE": 21.193045,
-    "forwardEps": 15.68439,
-    "trailingPE": 23.326315,
+    "forwardPE": 21.219305,
+    "forwardEps": 15.66498,
+    "trailingPE": 23.083334,
     "earningsGrowth": 0.028,
     "revenueGrowth": 0.049,
-    "pegRatio": 231.41
+    "pegRatio": 234.83
   },
   "PG": {
     "forwardPE": 23.724102,
@@ -133,7 +133,7 @@
     "trailingPE": 26.57982,
     "earningsGrowth": 0.008,
     "revenueGrowth": 0.04,
-    "pegRatio": 6.59
+    "pegRatio": 6.72
   },
   "JNJ": {
     "forwardPE": 22.921984,
@@ -141,39 +141,39 @@
     "trailingPE": 39.113808,
     "earningsGrowth": -0.959,
     "revenueGrowth": 0.059,
-    "pegRatio": 7.22
+    "pegRatio": 7.31
   },
   "ABBV": {
-    "forwardPE": 18.024366,
-    "forwardEps": 16.23469,
-    "trailingPE": 50.71404,
+    "forwardPE": 18.036665,
+    "forwardEps": 16.22362,
+    "trailingPE": 50.278347,
     "earningsGrowth": 22.821,
     "revenueGrowth": 0.103,
-    "pegRatio": 7.0
+    "pegRatio": 7.13
   },
   "WMT": {
-    "forwardPE": 38.630238,
-    "forwardEps": 3.2283,
-    "trailingPE": 45.184784,
+    "forwardPE": 38.64963,
+    "forwardEps": 3.22668,
+    "trailingPE": 47.418247,
     "earningsGrowth": -0.195,
     "revenueGrowth": 0.052,
-    "pegRatio": 2.07
+    "pegRatio": 2.12
   },
   "COST": {
     "forwardPE": 41.96449,
     "forwardEps": 25.06429,
-    "trailingPE": 47.984035,
+    "trailingPE": 46.99777,
     "earningsGrowth": 0.258,
     "revenueGrowth": 0.126,
-    "pegRatio": 3.48
+    "pegRatio": 3.55
   },
   "MRK": {
-    "forwardPE": 15.489177,
-    "forwardEps": 8.96497,
-    "trailingPE": 138.86,
+    "forwardPE": 15.6600485,
+    "forwardEps": 8.86715,
+    "trailingPE": 140.26262,
     "earningsGrowth": -0.12,
     "revenueGrowth": 0.047,
-    "pegRatio": 10.18
+    "pegRatio": 10.39
   },
   "ORCL": {
     "forwardPE": 11.044844,
@@ -181,31 +181,31 @@
     "trailingPE": 20.484642,
     "earningsGrowth": -0.248,
     "revenueGrowth": 0.376,
-    "pegRatio": 1.87
+    "pegRatio": 1.85
   },
   "CRM": {
-    "forwardPE": 9.731236,
-    "forwardEps": 16.0997,
+    "forwardPE": 9.729068,
+    "forwardEps": 16.10329,
     "trailingPE": 13.963458,
     "earningsGrowth": 0.128,
     "revenueGrowth": 0.134,
-    "pegRatio": 0.31
+    "pegRatio": 0.32
   },
   "BAC": {
     "forwardPE": 9.211482,
     "forwardEps": 5.15118,
-    "trailingPE": 11.406251,
+    "trailingPE": 11.324582,
     "earningsGrowth": -0.125,
     "revenueGrowth": 0.034,
-    "pegRatio": 2.41
+    "pegRatio": 2.44
   },
   "AMD": {
-    "forwardPE": 27.32568,
-    "forwardEps": 17.60615,
+    "forwardPE": 27.272253,
+    "forwardEps": 17.64064,
     "trailingPE": 102.79915,
     "earningsGrowth": 0.938,
     "revenueGrowth": 0.447,
-    "pegRatio": 14.26
+    "pegRatio": 13.59
   },
   "KO": {
     "forwardPE": 26.621275,
@@ -213,15 +213,15 @@
     "trailingPE": 27.58651,
     "earningsGrowth": 0.083,
     "revenueGrowth": 0.074,
-    "pegRatio": 2.53
+    "pegRatio": 2.57
   },
   "CVX": {
-    "forwardPE": 12.904166,
-    "forwardEps": 16.25289,
-    "trailingPE": 15.099351,
+    "forwardPE": 12.904159,
+    "forwardEps": 16.2529,
+    "trailingPE": 15.398678,
     "earningsGrowth": 1.78,
     "revenueGrowth": 0.348,
-    "pegRatio": 0.7
+    "pegRatio": 0.72
   },
   "MCD": {
     "forwardPE": 21.068277,
@@ -229,7 +229,7 @@
     "trailingPE": 22.708069,
     "earningsGrowth": 0.104,
     "revenueGrowth": 0.011,
-    "pegRatio": 4.1
+    "pegRatio": 4.18
   },
   "NFLX": {
     "forwardPE": 17.451574,
@@ -237,15 +237,15 @@
     "trailingPE": 18.956646,
     "earningsGrowth": 0.475,
     "revenueGrowth": 0.118,
-    "pegRatio": 0.71
+    "pegRatio": 0.74
   },
   "PFE": {
-    "forwardPE": 9.071766,
-    "forwardEps": 2.9443,
-    "trailingPE": 38.710144,
+    "forwardPE": 9.276592,
+    "forwardEps": 2.87929,
+    "trailingPE": 38.157143,
     "earningsGrowth": -0.097,
     "revenueGrowth": -0.004,
-    "pegRatio": 12.95
+    "pegRatio": 13.25
   },
   "ABT": {
     "forwardPE": 18.213207,
@@ -253,7 +253,7 @@
     "trailingPE": 40.3097,
     "earningsGrowth": -0.436,
     "revenueGrowth": 0.145,
-    "pegRatio": 16.88
+    "pegRatio": 17.27
   },
   "TXN": {
     "forwardPE": 24.94653,
@@ -261,7 +261,7 @@
     "trailingPE": 38.092087,
     "earningsGrowth": 0.77,
     "revenueGrowth": 0.277,
-    "pegRatio": 52.06
+    "pegRatio": 51.13
   },
   "CSCO": {
     "forwardPE": 22.023853,
@@ -269,15 +269,15 @@
     "trailingPE": 35.43351,
     "earningsGrowth": 0.583,
     "revenueGrowth": 0.244,
-    "pegRatio": 5.05
+    "pegRatio": 5.12
   },
   "PM": {
     "forwardPE": 20.475386,
     "forwardEps": 9.00447,
-    "trailingPE": 27.113234,
+    "trailingPE": 26.915329,
     "earningsGrowth": -0.048,
     "revenueGrowth": 0.055,
-    "pegRatio": 7.33
+    "pegRatio": 7.48
   },
   "LIN": {
     "forwardPE": 25.983952,
@@ -285,23 +285,23 @@
     "trailingPE": 33.74834,
     "earningsGrowth": -0.105,
     "revenueGrowth": 0.092,
-    "pegRatio": 1.92
+    "pegRatio": 1.95
   },
   "ACN": {
-    "forwardPE": 14.419174,
-    "forwardEps": 15.65693,
-    "trailingPE": 16.03409,
+    "forwardPE": 14.412592,
+    "forwardEps": 15.66408,
+    "trailingPE": 15.44186,
     "earningsGrowth": 0.148,
     "revenueGrowth": 0.037,
-    "pegRatio": 1.96
+    "pegRatio": 2.02
   },
   "NKE": {
-    "forwardPE": 25.969873,
-    "forwardEps": 1.28187,
-    "trailingPE": 18.702248,
+    "forwardPE": 26.88081,
+    "forwardEps": 1.23843,
+    "trailingPE": 17.42932,
     "earningsGrowth": -0.311,
     "revenueGrowth": -0.113,
-    "pegRatio": 5.84
+    "pegRatio": 6.0
   },
   "DIS": {
     "forwardPE": 15.848574,
@@ -309,7 +309,7 @@
     "trailingPE": 24.204264,
     "earningsGrowth": 1.073,
     "revenueGrowth": 0.155,
-    "pegRatio": 0.61
+    "pegRatio": 0.63
   },
   "AXP": {
     "forwardPE": 15.177424,
@@ -317,7 +317,7 @@
     "trailingPE": 17.27662,
     "earningsGrowth": 0.309,
     "revenueGrowth": 0.113,
-    "pegRatio": 1.29
+    "pegRatio": 1.32
   },
   "HON": {
     "forwardPE": 23.745989,
@@ -325,7 +325,7 @@
     "trailingPE": 11.3002405,
     "earningsGrowth": -0.636,
     "revenueGrowth": 0.013,
-    "pegRatio": 2.13
+    "pegRatio": 2.17
   },
   "INTC": {
     "forwardPE": 31.811417,
@@ -341,7 +341,7 @@
     "trailingPE": 24.277304,
     "earningsGrowth": 0.25,
     "revenueGrowth": 0.047,
-    "pegRatio": 0.95
+    "pegRatio": 0.96
   },
   "AMGN": {
     "forwardPE": 18.91987,
@@ -349,7 +349,7 @@
     "trailingPE": 27.61971,
     "earningsGrowth": 0.194,
     "revenueGrowth": 0.085,
-    "pegRatio": 2.23
+    "pegRatio": 2.26
   },
   "GE": {
     "forwardPE": 38.538837,
@@ -357,7 +357,7 @@
     "trailingPE": 41.15657,
     "earningsGrowth": 0.089,
     "revenueGrowth": 0.159,
-    "pegRatio": 1.18
+    "pegRatio": 1.22
   },
   "LOW": {
     "forwardPE": 17.390808,
@@ -365,15 +365,15 @@
     "trailingPE": 18.40604,
     "earningsGrowth": 0.034,
     "revenueGrowth": 0.093,
-    "pegRatio": 28.6
+    "pegRatio": 29.1
   },
   "SBUX": {
     "forwardPE": 28.618193,
     "forwardEps": 3.727,
-    "trailingPE": 48.262444,
+    "trailingPE": 47.19469,
     "earningsGrowth": 4.053,
     "revenueGrowth": -0.045,
-    "pegRatio": 5.04
+    "pegRatio": 5.19
   },
   "BA": {
     "forwardPE": 78.381546,
@@ -386,10 +386,10 @@
   "RTX": {
     "forwardPE": 26.113155,
     "forwardEps": 8.09477,
-    "trailingPE": 33.49921,
+    "trailingPE": 34.37073,
     "earningsGrowth": 0.34,
     "revenueGrowth": 0.111,
-    "pegRatio": 1.48
+    "pegRatio": 1.53
   },
   "CAT": {
     "forwardPE": 18.290854,
@@ -397,15 +397,15 @@
     "trailingPE": 23.107536,
     "earningsGrowth": 0.461,
     "revenueGrowth": 0.173,
-    "pegRatio": 1.03
+    "pegRatio": 1.04
   },
   "NOW": {
-    "forwardPE": 16.768694,
-    "forwardEps": 4.7863,
+    "forwardPE": 16.702774,
+    "forwardEps": 4.80519,
     "trailingPE": 57.74101,
     "earningsGrowth": -0.442,
     "revenueGrowth": 0.205,
-    "pegRatio": 1.25
+    "pegRatio": 1.28
   },
   "INTU": {
     "forwardPE": 10.980505,
@@ -413,23 +413,23 @@
     "trailingPE": 16.187252,
     "earningsGrowth": 0.629,
     "revenueGrowth": 0.121,
-    "pegRatio": 0.86
+    "pegRatio": 0.88
   },
   "ISRG": {
-    "forwardPE": 35.12968,
-    "forwardEps": 12.47606,
+    "forwardPE": 35.152023,
+    "forwardEps": 12.46813,
     "trailingPE": 52.99637,
     "earningsGrowth": -0.236,
     "revenueGrowth": 0.217,
-    "pegRatio": 4.24
+    "pegRatio": 4.33
   },
   "GS": {
-    "forwardPE": 11.017062,
-    "forwardEps": 74.35648,
+    "forwardPE": 11.04323,
+    "forwardEps": 74.18029,
     "trailingPE": 11.778432,
     "earningsGrowth": 0.388,
     "revenueGrowth": 0.233,
-    "pegRatio": 4.27
+    "pegRatio": 4.26
   },
   "SPGI": {
     "forwardPE": 23.3038,
@@ -437,12 +437,12 @@
     "trailingPE": 28.085424,
     "earningsGrowth": 0.101,
     "revenueGrowth": 0.068,
-    "pegRatio": 3.65
+    "pegRatio": 3.69
   },
   "MS": {
-    "forwardPE": 12.407173,
-    "forwardEps": 13.59375,
-    "trailingPE": 13.343354,
+    "forwardPE": 12.411738,
+    "forwardEps": 13.58875,
+    "trailingPE": 13.3751,
     "earningsGrowth": 0.082,
     "revenueGrowth": 0.108,
     "pegRatio": 1.35
@@ -453,15 +453,15 @@
     "trailingPE": 26.002506,
     "earningsGrowth": 0.254,
     "revenueGrowth": 0.191,
-    "pegRatio": 8.03
+    "pegRatio": 8.21
   },
   "SYK": {
-    "forwardPE": 18.367483,
-    "forwardEps": 16.27768,
-    "trailingPE": 32.67541,
+    "forwardPE": 18.36895,
+    "forwardEps": 16.27638,
+    "trailingPE": 31.772585,
     "earningsGrowth": -0.117,
     "revenueGrowth": 0.076,
-    "pegRatio": 2.29
+    "pegRatio": 2.35
   },
   "PEP": {
     "forwardPE": 16.590899,
@@ -469,15 +469,15 @@
     "trailingPE": 17.852829,
     "earningsGrowth": 0.174,
     "revenueGrowth": 0.056,
-    "pegRatio": 2.75
+    "pegRatio": 2.85
   },
   "TMO": {
-    "forwardPE": 26.209509,
-    "forwardEps": 27.78648,
+    "forwardPE": 26.212652,
+    "forwardEps": 27.78315,
     "trailingPE": 38.41087,
     "earningsGrowth": 0.087,
     "revenueGrowth": 0.091,
-    "pegRatio": 17.81
+    "pegRatio": 17.97
   },
   "PLD": {
     "forwardPE": 36.955555,
@@ -485,7 +485,7 @@
     "trailingPE": 29.303963,
     "earningsGrowth": 0.052,
     "revenueGrowth": 0.102,
-    "pegRatio": 2.49
+    "pegRatio": 2.58
   },
   "VRTX": {
     "forwardPE": 26.379763,
@@ -493,15 +493,15 @@
     "trailingPE": 34.184124,
     "earningsGrowth": -0.39,
     "revenueGrowth": 0.118,
-    "pegRatio": 2.54
+    "pegRatio": 2.55
   },
   "REGN": {
-    "forwardPE": 14.400211,
-    "forwardEps": 72.88157,
+    "forwardPE": 14.438192,
+    "forwardEps": 72.68985,
     "trailingPE": 23.198717,
     "earningsGrowth": 0.355,
     "revenueGrowth": 0.363,
-    "pegRatio": 7.36
+    "pegRatio": 7.5
   },
   "MMC": {
     "forwardPE": null,
@@ -512,12 +512,12 @@
     "pegRatio": null
   },
   "CB": {
-    "forwardPE": 12.315299,
-    "forwardEps": 29.47391,
-    "trailingPE": 12.660622,
+    "forwardPE": 12.307782,
+    "forwardEps": 29.49191,
+    "trailingPE": 12.722748,
     "earningsGrowth": 0.044,
     "revenueGrowth": 0.003,
-    "pegRatio": 1.61
+    "pegRatio": 1.65
   },
   "ETN": {
     "forwardPE": 20.493687,
@@ -525,7 +525,7 @@
     "trailingPE": 33.494503,
     "earningsGrowth": 0.07,
     "revenueGrowth": 0.28,
-    "pegRatio": 2.37
+    "pegRatio": 2.36
   },
   "DE": {
     "forwardPE": 24.344759,
@@ -533,7 +533,7 @@
     "trailingPE": 35.194294,
     "earningsGrowth": -0.009,
     "revenueGrowth": -0.023,
-    "pegRatio": 41.41
+    "pegRatio": 42.35
   },
   "BKNG": {
     "forwardPE": 12.508482,
@@ -544,20 +544,20 @@
     "pegRatio": 0.18
   },
   "MDT": {
-    "forwardPE": 14.946223,
-    "forwardEps": 6.30661,
-    "trailingPE": 18.267443,
+    "forwardPE": 14.935141,
+    "forwardEps": 6.31129,
+    "trailingPE": 18.16185,
     "earningsGrowth": 1.056,
     "revenueGrowth": 0.045,
-    "pegRatio": 2.12
+    "pegRatio": 2.15
   },
   "NEE": {
-    "forwardPE": 19.212196,
-    "forwardEps": 4.36962,
-    "trailingPE": 15.126125,
+    "forwardPE": 19.213516,
+    "forwardEps": 4.36932,
+    "trailingPE": 15.044803,
     "earningsGrowth": 0.932,
     "revenueGrowth": 0.016,
-    "pegRatio": 0.41
+    "pegRatio": 0.42
   },
   "MO": {
     "forwardPE": 13.018219,
@@ -565,7 +565,7 @@
     "trailingPE": 15.962887,
     "earningsGrowth": 0.067,
     "revenueGrowth": 0.036,
-    "pegRatio": 0.59
+    "pegRatio": 0.6
   },
   "T": {
     "forwardPE": 9.419963,
@@ -573,15 +573,15 @@
     "trailingPE": 13.069519,
     "earningsGrowth": -0.904,
     "revenueGrowth": 0.053,
-    "pegRatio": 0.61
+    "pegRatio": 0.63
   },
   "VZ": {
-    "forwardPE": 9.659789,
-    "forwardEps": 5.30964,
-    "trailingPE": 13.017767,
+    "forwardPE": 9.6485405,
+    "forwardEps": 5.31583,
+    "trailingPE": 13.084184,
     "earningsGrowth": 0.068,
     "revenueGrowth": 0.015,
-    "pegRatio": 10.73
+    "pegRatio": 10.97
   },
   "CL": {
     "forwardPE": 23.562656,
@@ -589,7 +589,7 @@
     "trailingPE": 37.47471,
     "earningsGrowth": 0.033,
     "revenueGrowth": 0.046,
-    "pegRatio": 13.8
+    "pegRatio": 14.06
   },
   "BMY": {
     "forwardPE": 8.465629,
@@ -597,11 +597,11 @@
     "trailingPE": 12.534368,
     "earningsGrowth": -0.028,
     "revenueGrowth": 0.069,
-    "pegRatio": 2.68
+    "pegRatio": 2.72
   },
   "GILD": {
-    "forwardPE": 16.132921,
-    "forwardEps": 10.12402,
+    "forwardPE": 16.128365,
+    "forwardEps": 10.12688,
     "trailingPE": null,
     "earningsGrowth": -0.202,
     "revenueGrowth": 0.068,
@@ -613,7 +613,7 @@
     "trailingPE": 11.671516,
     "earningsGrowth": -0.216,
     "revenueGrowth": 0.056,
-    "pegRatio": 8.51
+    "pegRatio": 8.64
   },
   "ELV": {
     "forwardPE": 12.795453,
@@ -621,7 +621,7 @@
     "trailingPE": 16.455627,
     "earningsGrowth": 0.179,
     "revenueGrowth": 0.014,
-    "pegRatio": 14.92
+    "pegRatio": 15.26
   },
   "HCA": {
     "forwardPE": 16.497885,
@@ -629,15 +629,15 @@
     "trailingPE": 17.096848,
     "earningsGrowth": 0.045,
     "revenueGrowth": 0.036,
-    "pegRatio": 1.81
+    "pegRatio": 1.89
   },
   "MCO": {
-    "forwardPE": 26.11306,
-    "forwardEps": 18.59223,
-    "trailingPE": 31.32258,
+    "forwardPE": 26.14083,
+    "forwardEps": 18.57248,
+    "trailingPE": 29.22938,
     "earningsGrowth": 0.178,
     "revenueGrowth": 0.008,
-    "pegRatio": 3.67
+    "pegRatio": 3.72
   },
   "ICE": {
     "forwardPE": 20.360119,
@@ -645,15 +645,15 @@
     "trailingPE": 24.779291,
     "earningsGrowth": 0.176,
     "revenueGrowth": 0.147,
-    "pegRatio": 3.87
+    "pegRatio": 3.96
   },
   "TJX": {
     "forwardPE": 24.495155,
     "forwardEps": 5.69827,
-    "trailingPE": 25.42441,
+    "trailingPE": 25.332123,
     "earningsGrowth": 0.086,
     "revenueGrowth": 0.055,
-    "pegRatio": 1.22
+    "pegRatio": 1.25
   },
   "USB": {
     "forwardPE": 9.122543,
@@ -661,39 +661,39 @@
     "trailingPE": 10.420234,
     "earningsGrowth": 0.102,
     "revenueGrowth": 0.084,
-    "pegRatio": 16.13
+    "pegRatio": 16.42
   },
   "PNC": {
-    "forwardPE": 9.507061,
-    "forwardEps": 21.35255,
+    "forwardPE": 9.506902,
+    "forwardEps": 21.35291,
     "trailingPE": 10.809371,
     "earningsGrowth": 0.143,
     "revenueGrowth": 0.109,
-    "pegRatio": 1.42
+    "pegRatio": 1.44
   },
   "AON": {
-    "forwardPE": 16.259365,
-    "forwardEps": 20.22219,
+    "forwardPE": 16.296654,
+    "forwardEps": 20.17592,
     "trailingPE": 17.996716,
     "earningsGrowth": 0.057,
     "revenueGrowth": 0.026,
-    "pegRatio": 0.49
+    "pegRatio": 0.51
   },
   "ZTS": {
-    "forwardPE": 13.2567625,
-    "forwardEps": 6.36279,
+    "forwardPE": 13.235961,
+    "forwardEps": 6.37279,
     "trailingPE": 14.345238,
     "earningsGrowth": -0.118,
     "revenueGrowth": -0.013,
-    "pegRatio": 1.92
+    "pegRatio": 1.99
   },
   "COF": {
-    "forwardPE": 7.2170515,
-    "forwardEps": 23.81582,
-    "trailingPE": 10.564229,
+    "forwardPE": 7.2099376,
+    "forwardEps": 23.83932,
+    "trailingPE": 10.531863,
     "earningsGrowth": 0.162,
     "revenueGrowth": 0.062,
-    "pegRatio": 1.42
+    "pegRatio": 1.44
   },
   "APD": {
     "forwardPE": 19.078798,
@@ -701,39 +701,39 @@
     "trailingPE": 123.91631,
     "earningsGrowth": 130.054,
     "revenueGrowth": 0.123,
-    "pegRatio": 51.86
+    "pegRatio": 52.76
   },
   "ECL": {
-    "forwardPE": 32.489693,
-    "forwardEps": 9.44361,
+    "forwardPE": 32.474598,
+    "forwardEps": 9.448,
     "trailingPE": 41.74422,
     "earningsGrowth": -0.049,
     "revenueGrowth": 0.127,
-    "pegRatio": 3.07
+    "pegRatio": 3.1
   },
   "CME": {
-    "forwardPE": 24.31219,
-    "forwardEps": 13.24274,
-    "trailingPE": 25.922705,
+    "forwardPE": 24.316412,
+    "forwardEps": 13.24044,
+    "trailingPE": 25.798077,
     "earningsGrowth": 0.161,
     "revenueGrowth": 0.13,
-    "pegRatio": 2.06
+    "pegRatio": 2.12
   },
   "LRCX": {
-    "forwardPE": 14.615015,
-    "forwardEps": 12.2511,
+    "forwardPE": 14.589648,
+    "forwardEps": 12.2724,
     "trailingPE": 26.684053,
     "earningsGrowth": 0.766,
     "revenueGrowth": 0.544,
-    "pegRatio": 1.6
+    "pegRatio": 1.5
   },
   "KLAC": {
-    "forwardPE": 19.493261,
-    "forwardEps": 7.11015,
-    "trailingPE": 34.824123,
+    "forwardPE": 19.663313,
+    "forwardEps": 7.04866,
+    "trailingPE": 34.39206,
     "earningsGrowth": 0.388,
     "revenueGrowth": 0.289,
-    "pegRatio": 2.07
+    "pegRatio": 1.96
   },
   "AMAT": {
     "forwardPE": 11.999024,
@@ -741,7 +741,7 @@
     "trailingPE": 23.575277,
     "earningsGrowth": 0.433,
     "revenueGrowth": 0.531,
-    "pegRatio": 1.73
+    "pegRatio": 1.62
   },
   "PANW": {
     "forwardPE": 101.649284,
@@ -749,7 +749,7 @@
     "trailingPE": 878.8597,
     "earningsGrowth": 0.213,
     "revenueGrowth": 0.392,
-    "pegRatio": 16.52
+    "pegRatio": 16.78
   },
   "MU": {
     "forwardPE": 3.6948864,
@@ -765,7 +765,7 @@
     "trailingPE": 103.58394,
     "earningsGrowth": -0.649,
     "revenueGrowth": 0.159,
-    "pegRatio": 34.31
+    "pegRatio": 30.91
   },
   "CDNS": {
     "forwardPE": 28.362278,
@@ -773,7 +773,7 @@
     "trailingPE": 55.590454,
     "earningsGrowth": 0.0,
     "revenueGrowth": 0.22,
-    "pegRatio": 4.22
+    "pegRatio": 3.66
   },
   "ADI": {
     "forwardPE": 18.152214,
@@ -781,15 +781,15 @@
     "trailingPE": 35.192947,
     "earningsGrowth": 1.125,
     "revenueGrowth": 0.422,
-    "pegRatio": 1.49
+    "pegRatio": 1.46
   },
   "MRVL": {
-    "forwardPE": 18.560463,
-    "forwardEps": 8.65334,
+    "forwardPE": 18.533585,
+    "forwardEps": 8.66589,
     "trailingPE": 100.38125,
     "earningsGrowth": -0.659,
     "revenueGrowth": 0.521,
-    "pegRatio": 20.12
+    "pegRatio": 18.48
   },
   "QCOM": {
     "forwardPE": 13.576512,
@@ -805,7 +805,7 @@
     "trailingPE": 11.197755,
     "earningsGrowth": 0.127,
     "revenueGrowth": 0.004,
-    "pegRatio": 1.01
+    "pegRatio": 1.03
   },
   "SCHW": {
     "forwardPE": 12.3608055,
@@ -813,23 +813,23 @@
     "trailingPE": 16.331625,
     "earningsGrowth": 0.286,
     "revenueGrowth": 0.169,
-    "pegRatio": 0.93
+    "pegRatio": 0.95
   },
   "AIG": {
-    "forwardPE": 8.839686,
-    "forwardEps": 8.75936,
-    "trailingPE": 12.529126,
+    "forwardPE": 8.835007,
+    "forwardEps": 8.764,
+    "trailingPE": 12.508885,
     "earningsGrowth": 0.72,
     "revenueGrowth": 0.164,
-    "pegRatio": 4.41
+    "pegRatio": 4.54
   },
   "ALL": {
-    "forwardPE": 9.147566,
-    "forwardEps": 28.88965,
-    "trailingPE": 6.028056,
+    "forwardPE": 9.228499,
+    "forwardEps": 28.63629,
+    "trailingPE": 5.993876,
     "earningsGrowth": -0.424,
     "revenueGrowth": 0.005,
-    "pegRatio": 0.35
+    "pegRatio": 0.36
   },
   "PRU": {
     "forwardPE": 8.050208,
@@ -837,7 +837,7 @@
     "trailingPE": 10.136613,
     "earningsGrowth": -0.012,
     "revenueGrowth": -0.192,
-    "pegRatio": 1.24
+    "pegRatio": 1.27
   },
   "AFL": {
     "forwardPE": 15.014163,
@@ -845,15 +845,15 @@
     "trailingPE": 16.978104,
     "earningsGrowth": -0.802,
     "revenueGrowth": -0.31,
-    "pegRatio": 8.0
+    "pegRatio": 8.16
   },
   "MET": {
-    "forwardPE": 8.24149,
-    "forwardEps": 11.18487,
-    "trailingPE": 12.049673,
+    "forwardPE": 8.235961,
+    "forwardEps": 11.19238,
+    "trailingPE": 11.894194,
     "earningsGrowth": 2.008,
     "revenueGrowth": 0.182,
-    "pegRatio": 2.46
+    "pegRatio": 2.51
   },
   "TRV": {
     "forwardPE": 12.379189,
@@ -861,7 +861,7 @@
     "trailingPE": 10.211112,
     "earningsGrowth": 0.097,
     "revenueGrowth": -0.005,
-    "pegRatio": 0.46
+    "pegRatio": 0.47
   },
   "PGR": {
     "forwardPE": 14.461461,
@@ -869,7 +869,7 @@
     "trailingPE": 11.610076,
     "earningsGrowth": -0.018,
     "revenueGrowth": 0.03,
-    "pegRatio": 0.48
+    "pegRatio": 0.49
   },
   "BK": {
     "forwardPE": null,
@@ -880,12 +880,12 @@
     "pegRatio": null
   },
   "STT": {
-    "forwardPE": 10.269649,
-    "forwardEps": 15.46499,
+    "forwardPE": 10.247999,
+    "forwardEps": 15.49766,
     "trailingPE": 12.975491,
     "earningsGrowth": 0.327,
     "revenueGrowth": 0.133,
-    "pegRatio": 1.02
+    "pegRatio": 1.04
   },
   "FITB": {
     "forwardPE": 9.431948,
@@ -893,7 +893,7 @@
     "trailingPE": 15.862416,
     "earningsGrowth": -0.011,
     "revenueGrowth": 0.505,
-    "pegRatio": 8.86
+    "pegRatio": 8.97
   },
   "KEY": {
     "forwardPE": 8.30306,
@@ -901,7 +901,7 @@
     "trailingPE": 9.983517,
     "earningsGrowth": 0.244,
     "revenueGrowth": 0.115,
-    "pegRatio": 2.58
+    "pegRatio": 2.61
   },
   "RF": {
     "forwardPE": 8.602324,
@@ -909,7 +909,7 @@
     "trailingPE": 9.627451,
     "earningsGrowth": 0.164,
     "revenueGrowth": 0.052,
-    "pegRatio": 0.97
+    "pegRatio": 0.99
   },
   "MMM": {
     "forwardPE": 18.870838,
@@ -917,7 +917,7 @@
     "trailingPE": 27.908957,
     "earningsGrowth": 0.697,
     "revenueGrowth": 0.01,
-    "pegRatio": 198.18
+    "pegRatio": 200.06
   },
   "FDX": {
     "forwardPE": 14.84804,
@@ -925,23 +925,23 @@
     "trailingPE": 16.792454,
     "earningsGrowth": -0.689,
     "revenueGrowth": 0.119,
-    "pegRatio": 1.53
+    "pegRatio": 1.57
   },
   "UPS": {
     "forwardPE": 14.248004,
     "forwardEps": 8.08043,
-    "trailingPE": 22.013384,
+    "trailingPE": 22.183044,
     "earningsGrowth": -0.116,
     "revenueGrowth": 0.067,
-    "pegRatio": 22.41
+    "pegRatio": 22.97
   },
   "EMR": {
-    "forwardPE": 20.381468,
-    "forwardEps": 8.06566,
-    "trailingPE": 34.463314,
+    "forwardPE": 20.424494,
+    "forwardEps": 8.04867,
+    "trailingPE": 34.319416,
     "earningsGrowth": 0.238,
     "revenueGrowth": 0.071,
-    "pegRatio": 2.22
+    "pegRatio": 2.24
   },
   "GD": {
     "forwardPE": 20.085712,
@@ -949,7 +949,7 @@
     "trailingPE": 21.952791,
     "earningsGrowth": 0.157,
     "revenueGrowth": 0.129,
-    "pegRatio": 2.81
+    "pegRatio": 2.86
   },
   "LMT": {
     "forwardPE": 18.754988,
@@ -957,71 +957,71 @@
     "trailingPE": 22.187143,
     "earningsGrowth": 0.147,
     "revenueGrowth": 0.113,
-    "pegRatio": 4.05
+    "pegRatio": 4.15
   },
   "NOC": {
-    "forwardPE": 19.453482,
-    "forwardEps": 29.92986,
-    "trailingPE": 17.92059,
+    "forwardPE": 19.438168,
+    "forwardEps": 29.95344,
+    "trailingPE": 18.378788,
     "earningsGrowth": 0.029,
     "revenueGrowth": 0.067,
-    "pegRatio": 8.45
+    "pegRatio": 8.68
   },
   "SLB": {
-    "forwardPE": 15.278607,
-    "forwardEps": 3.07816,
-    "trailingPE": 22.830097,
+    "forwardPE": 15.344158,
+    "forwardEps": 3.06501,
+    "trailingPE": 22.079811,
     "earningsGrowth": -0.02,
     "revenueGrowth": 0.058,
-    "pegRatio": 1.85
+    "pegRatio": 1.91
   },
   "BSX": {
     "forwardPE": 15.023932,
     "forwardEps": 3.13167,
-    "trailingPE": 19.686192,
+    "trailingPE": 19.852322,
     "earningsGrowth": -0.215,
     "revenueGrowth": 0.014,
-    "pegRatio": 0.76
+    "pegRatio": 0.79
   },
   "EW": {
     "forwardPE": 31.176828,
     "forwardEps": 3.40381,
-    "trailingPE": 61.697674,
+    "trailingPE": 62.05848,
     "earningsGrowth": 0.067,
     "revenueGrowth": 0.105,
-    "pegRatio": 9.24
+    "pegRatio": 9.26
   },
   "NSC": {
-    "forwardPE": 22.830564,
-    "forwardEps": 14.56162,
+    "forwardPE": 22.836212,
+    "forwardEps": 14.55802,
     "trailingPE": 27.866722,
     "earningsGrowth": 0.067,
     "revenueGrowth": 0.136,
-    "pegRatio": 51.02
+    "pegRatio": 52.78
   },
   "UNP": {
     "forwardPE": 20.043306,
     "forwardEps": 14.47366,
-    "trailingPE": 22.540792,
+    "trailingPE": 22.628706,
     "earningsGrowth": 0.159,
     "revenueGrowth": 0.153,
-    "pegRatio": 3.37
+    "pegRatio": 3.46
   },
   "CSX": {
-    "forwardPE": 21.065664,
-    "forwardEps": 2.35027,
-    "trailingPE": 26.195766,
+    "forwardPE": 21.125347,
+    "forwardEps": 2.34363,
+    "trailingPE": 25.786459,
     "earningsGrowth": 0.538,
     "revenueGrowth": 0.12,
-    "pegRatio": 6.52
+    "pegRatio": 6.71
   },
   "GWW": {
-    "forwardPE": 27.490604,
-    "forwardEps": 52.13272,
+    "forwardPE": 27.438416,
+    "forwardEps": 52.23188,
     "trailingPE": 31.491102,
     "earningsGrowth": 1.029,
     "revenueGrowth": 0.113,
-    "pegRatio": 1.48
+    "pegRatio": 1.5
   },
   "ITW": {
     "forwardPE": 22.78604,
@@ -1029,7 +1029,7 @@
     "trailingPE": 25.076715,
     "earningsGrowth": 0.068,
     "revenueGrowth": 0.044,
-    "pegRatio": 4.5
+    "pegRatio": 4.61
   },
   "PH": {
     "forwardPE": 23.112783,
@@ -1037,28 +1037,28 @@
     "trailingPE": 32.830643,
     "earningsGrowth": 0.1,
     "revenueGrowth": 0.179,
-    "pegRatio": 2.13
+    "pegRatio": 2.15
   },
   "AME": {
-    "forwardPE": 24.976131,
-    "forwardEps": 9.66723,
+    "forwardPE": 24.975742,
+    "forwardEps": 9.66738,
     "trailingPE": 34.055004,
     "earningsGrowth": 0.156,
     "revenueGrowth": 0.173,
-    "pegRatio": 2.8
+    "pegRatio": 2.79
   },
   "TGT": {
-    "forwardPE": 16.165462,
-    "forwardEps": 9.77083,
-    "trailingPE": 14.359091,
+    "forwardPE": 16.171455,
+    "forwardEps": 9.76721,
+    "trailingPE": 14.679367,
     "earningsGrowth": 0.755,
     "revenueGrowth": 0.071,
-    "pegRatio": 8.15
+    "pegRatio": 8.08
   },
   "DG": {
-    "forwardPE": 16.58056,
-    "forwardEps": 8.41407,
-    "trailingPE": 17.637167,
+    "forwardPE": 16.59113,
+    "forwardEps": 8.40871,
+    "trailingPE": 17.52638,
     "earningsGrowth": 0.164,
     "revenueGrowth": 0.045,
     "pegRatio": 0.48
@@ -1069,7 +1069,7 @@
     "trailingPE": 14.030426,
     "earningsGrowth": null,
     "revenueGrowth": 0.03,
-    "pegRatio": 0.46
+    "pegRatio": 0.47
   },
   "CVS": {
     "forwardPE": 9.219501,
@@ -1077,15 +1077,15 @@
     "trailingPE": 9.341464,
     "earningsGrowth": null,
     "revenueGrowth": 0.054,
-    "pegRatio": 1.08
+    "pegRatio": 1.1
   },
   "MCK": {
     "forwardPE": 20.794699,
     "forwardEps": 52.55474,
-    "trailingPE": 28.474726,
+    "trailingPE": 28.18829,
     "earningsGrowth": 0.17,
     "revenueGrowth": 0.076,
-    "pegRatio": 1.4
+    "pegRatio": 1.45
   },
   "IQV": {
     "forwardPE": 19.591835,
@@ -1093,15 +1093,15 @@
     "trailingPE": 33.65815,
     "earningsGrowth": 0.088,
     "revenueGrowth": 0.08,
-    "pegRatio": 2.08
+    "pegRatio": 2.12
   },
   "DGX": {
-    "forwardPE": 22.6308,
-    "forwardEps": 11.98411,
+    "forwardPE": 22.629044,
+    "forwardEps": 11.98504,
     "trailingPE": 27.012947,
     "earningsGrowth": 0.287,
     "revenueGrowth": 0.1,
-    "pegRatio": 26.96
+    "pegRatio": 27.25
   },
   "A": {
     "forwardPE": 24.57949,
@@ -1109,23 +1109,23 @@
     "trailingPE": 35.99029,
     "earningsGrowth": 0.048,
     "revenueGrowth": 0.096,
-    "pegRatio": 6.59
+    "pegRatio": 6.54
   },
   "STE": {
-    "forwardPE": 20.17986,
-    "forwardEps": 12.50752,
-    "trailingPE": 30.01189,
+    "forwardPE": 20.244604,
+    "forwardEps": 12.46752,
+    "trailingPE": 29.940685,
     "earningsGrowth": 0.129,
     "revenueGrowth": 0.088,
-    "pegRatio": 1.22
+    "pegRatio": 1.24
   },
   "ADSK": {
     "forwardPE": 15.328665,
     "forwardEps": 14.26543,
-    "trailingPE": 24.377926,
+    "trailingPE": 24.848864,
     "earningsGrowth": 0.675,
     "revenueGrowth": 0.166,
-    "pegRatio": 3.0
+    "pegRatio": 3.04
   },
   "IT": {
     "forwardPE": 10.558666,
@@ -1133,15 +1133,15 @@
     "trailingPE": 12.553725,
     "earningsGrowth": 6.128,
     "revenueGrowth": -0.013,
-    "pegRatio": 1.05
+    "pegRatio": 1.08
   },
   "GDDY": {
-    "forwardPE": 9.23266,
-    "forwardEps": 11.39,
-    "trailingPE": 14.464925,
+    "forwardPE": 8.997263,
+    "forwardEps": 11.688,
+    "trailingPE": 14.021334,
     "earningsGrowth": 0.377,
     "revenueGrowth": 0.06,
-    "pegRatio": 0.34
+    "pegRatio": 0.35
   },
   "VRSN": {
     "forwardPE": 31.230103,
@@ -1149,15 +1149,15 @@
     "trailingPE": 36.306465,
     "earningsGrowth": 0.035,
     "revenueGrowth": 0.057,
-    "pegRatio": 3.16
+    "pegRatio": 3.25
   },
   "CDW": {
     "forwardPE": 15.11073,
     "forwardEps": 12.44546,
-    "trailingPE": 22.021076,
+    "trailingPE": 21.249716,
     "earningsGrowth": 0.113,
     "revenueGrowth": 0.177,
-    "pegRatio": 5.68
+    "pegRatio": 5.81
   },
   "WDC": {
     "forwardPE": 9.06333,
@@ -1165,7 +1165,7 @@
     "trailingPE": 12.65459,
     "earningsGrowth": 0.509,
     "revenueGrowth": 0.555,
-    "pegRatio": 0.3
+    "pegRatio": 0.29
   },
   "STX": {
     "forwardPE": 9.29084,
@@ -1173,23 +1173,23 @@
     "trailingPE": 31.517044,
     "earningsGrowth": 2.123,
     "revenueGrowth": 0.61,
-    "pegRatio": 1.4
+    "pegRatio": 1.38
   },
   "HPQ": {
     "forwardPE": 9.345688,
     "forwardEps": 3.52462,
-    "trailingPE": 12.291044,
+    "trailingPE": 12.199999,
     "earningsGrowth": 0.005,
     "revenueGrowth": 0.093,
-    "pegRatio": 5.21
+    "pegRatio": 5.52
   },
   "DELL": {
     "forwardPE": 10.5842905,
     "forwardEps": 34.93007,
-    "trailingPE": 15.391756,
+    "trailingPE": 15.586425,
     "earningsGrowth": 2.868,
     "revenueGrowth": 1.034,
-    "pegRatio": 0.56
+    "pegRatio": 0.58
   },
   "ZBRA": {
     "forwardPE": 14.667194,
@@ -1197,39 +1197,39 @@
     "trailingPE": 26.347616,
     "earningsGrowth": 0.741,
     "revenueGrowth": 0.223,
-    "pegRatio": 10.42
+    "pegRatio": 10.37
   },
   "COP": {
     "forwardPE": 12.305458,
     "forwardEps": 11.07151,
-    "trailingPE": 14.0453615,
+    "trailingPE": 14.356165,
     "earningsGrowth": 1.419,
     "revenueGrowth": 0.293,
-    "pegRatio": 0.61
+    "pegRatio": 0.62
   },
   "EOG": {
     "forwardPE": 8.909014,
     "forwardEps": 16.58096,
-    "trailingPE": 9.3552885,
+    "trailingPE": 9.536475,
     "earningsGrowth": 0.974,
     "revenueGrowth": 0.427,
-    "pegRatio": 0.38
+    "pegRatio": 0.39
   },
   "DVN": {
-    "forwardPE": 8.81846,
-    "forwardEps": 4.94304,
-    "trailingPE": 9.974829,
+    "forwardPE": 8.556068,
+    "forwardEps": 5.09463,
+    "trailingPE": 10.208431,
     "earningsGrowth": -0.193,
     "revenueGrowth": 0.74,
-    "pegRatio": 0.51
+    "pegRatio": 0.53
   },
   "OXY": {
     "forwardPE": 10.167117,
     "forwardEps": 5.16764,
-    "trailingPE": 11.70156,
+    "trailingPE": 11.496717,
     "earningsGrowth": 1.494,
     "revenueGrowth": 0.19,
-    "pegRatio": 0.06
+    "pegRatio": 0.07
   },
   "HAL": {
     "forwardPE": 10.556344,
@@ -1237,7 +1237,7 @@
     "trailingPE": 13.029411,
     "earningsGrowth": 24.0,
     "revenueGrowth": 0.018,
-    "pegRatio": 0.32
+    "pegRatio": 0.33
   },
   "MPC": {
     "forwardPE": 7.1701264,
@@ -1285,39 +1285,39 @@
     "trailingPE": 11.552134,
     "earningsGrowth": -0.17,
     "revenueGrowth": -0.081,
-    "pegRatio": 0.29
+    "pegRatio": 0.31
   },
   "D": {
-    "forwardPE": 17.53789,
-    "forwardEps": 3.81916,
-    "trailingPE": 22.105612,
+    "forwardPE": 17.526875,
+    "forwardEps": 3.82156,
+    "trailingPE": 21.888891,
     "earningsGrowth": 0.12,
     "revenueGrowth": 0.241,
-    "pegRatio": 311.84
+    "pegRatio": 318.98
   },
   "DUK": {
     "forwardPE": 17.992361,
     "forwardEps": 7.17749,
-    "trailingPE": 18.90776,
+    "trailingPE": 18.935484,
     "earningsGrowth": 0.1,
     "revenueGrowth": 0.066,
-    "pegRatio": 1.28
+    "pegRatio": 1.31
   },
   "SO": {
     "forwardPE": 19.05104,
     "forwardEps": 4.95406,
-    "trailingPE": 21.746542,
+    "trailingPE": 21.547943,
     "earningsGrowth": 0.143,
     "revenueGrowth": 0.13,
-    "pegRatio": 2.25
+    "pegRatio": 2.3
   },
   "SRE": {
-    "forwardPE": 14.485211,
-    "forwardEps": 5.47731,
-    "trailingPE": 17.136068,
+    "forwardPE": 14.507276,
+    "forwardEps": 5.46898,
+    "trailingPE": 16.989292,
     "earningsGrowth": 10.363,
     "revenueGrowth": 0.013,
-    "pegRatio": 0.78
+    "pegRatio": 0.79
   },
   "ES": {
     "forwardPE": 14.311156,
@@ -1325,7 +1325,7 @@
     "trailingPE": 18.55145,
     "earningsGrowth": -0.071,
     "revenueGrowth": -0.075,
-    "pegRatio": 9.28
+    "pegRatio": 9.48
   },
   "PPL": {
     "forwardPE": 15.791585,
@@ -1333,23 +1333,23 @@
     "trailingPE": 19.229885,
     "earningsGrowth": 0.131,
     "revenueGrowth": 0.115,
-    "pegRatio": 0.18
+    "pegRatio": 0.19
   },
   "CMS": {
     "forwardPE": 17.09692,
     "forwardEps": 4.14987,
-    "trailingPE": 25.159575,
+    "trailingPE": 25.339285,
     "earningsGrowth": -0.579,
     "revenueGrowth": 0.08,
-    "pegRatio": 22.29
+    "pegRatio": 22.88
   },
   "ATO": {
-    "forwardPE": 16.962309,
-    "forwardEps": 9.84241,
-    "trailingPE": 19.66431,
+    "forwardPE": 16.965446,
+    "forwardEps": 9.84059,
+    "trailingPE": 19.641176,
     "earningsGrowth": 0.092,
     "revenueGrowth": 0.08,
-    "pegRatio": 1.81
+    "pegRatio": 1.85
   },
   "WEC": {
     "forwardPE": 19.490044,
@@ -1357,15 +1357,15 @@
     "trailingPE": 21.42909,
     "earningsGrowth": 0.422,
     "revenueGrowth": 0.089,
-    "pegRatio": 3.61
+    "pegRatio": 3.7
   },
   "XEL": {
-    "forwardPE": 17.55315,
-    "forwardEps": 4.57012,
+    "forwardPE": 17.568796,
+    "forwardEps": 4.56605,
     "trailingPE": 18.6993,
     "earningsGrowth": 0.727,
     "revenueGrowth": 0.066,
-    "pegRatio": 2.28
+    "pegRatio": 2.34
   },
   "PCG": {
     "forwardPE": 8.329264,
@@ -1373,15 +1373,15 @@
     "trailingPE": 11.118519,
     "earningsGrowth": -0.089,
     "revenueGrowth": -0.01,
-    "pegRatio": 0.2
+    "pegRatio": 0.21
   },
   "SPG": {
     "forwardPE": 32.12931,
     "forwardEps": 6.96,
-    "trailingPE": 15.995708,
+    "trailingPE": 16.145847,
     "earningsGrowth": -0.171,
     "revenueGrowth": 0.133,
-    "pegRatio": 0.9
+    "pegRatio": 0.92
   },
   "AMT": {
     "forwardPE": 29.198341,
@@ -1389,7 +1389,7 @@
     "trailingPE": 28.77324,
     "earningsGrowth": -0.099,
     "revenueGrowth": 0.025,
-    "pegRatio": 5.35
+    "pegRatio": 5.49
   },
   "CCI": {
     "forwardPE": 31.188057,
@@ -1397,15 +1397,15 @@
     "trailingPE": 36.903614,
     "earningsGrowth": -0.105,
     "revenueGrowth": -0.072,
-    "pegRatio": 29.62
+    "pegRatio": 30.25
   },
   "EQIX": {
-    "forwardPE": 52.677856,
-    "forwardEps": 20.36833,
-    "trailingPE": 65.38452,
+    "forwardPE": 52.476025,
+    "forwardEps": 20.44667,
+    "trailingPE": 64.44204,
     "earningsGrowth": 0.294,
     "revenueGrowth": 0.104,
-    "pegRatio": 2.21
+    "pegRatio": 2.25
   },
   "PSA": {
     "forwardPE": 37.100117,
@@ -1413,7 +1413,7 @@
     "trailingPE": 34.403786,
     "earningsGrowth": -0.354,
     "revenueGrowth": 0.108,
-    "pegRatio": 13.03
+    "pegRatio": 13.3
   },
   "WELL": {
     "forwardPE": 89.68404,
@@ -1421,7 +1421,7 @@
     "trailingPE": 113.05509,
     "earningsGrowth": 0.303,
     "revenueGrowth": 0.384,
-    "pegRatio": 6.57
+    "pegRatio": 6.85
   },
   "DLR": {
     "forwardPE": 58.438927,
@@ -1429,15 +1429,15 @@
     "trailingPE": 73.691986,
     "earningsGrowth": 2.205,
     "revenueGrowth": 0.207,
-    "pegRatio": 859.94
+    "pegRatio": 871.06
   },
   "O": {
-    "forwardPE": 38.58933,
-    "forwardEps": 1.55302,
-    "trailingPE": 41.047943,
+    "forwardPE": 37.803333,
+    "forwardEps": 1.58531,
+    "trailingPE": 41.33103,
     "earningsGrowth": 0.238,
     "revenueGrowth": 0.102,
-    "pegRatio": 14.11
+    "pegRatio": 14.52
   },
   "EQR": {
     "forwardPE": 41.35888,
@@ -1458,10 +1458,10 @@
   "EXR": {
     "forwardPE": 32.21151,
     "forwardEps": 4.94016,
-    "trailingPE": 32.147476,
+    "trailingPE": 32.21255,
     "earningsGrowth": 0.503,
     "revenueGrowth": 0.011,
-    "pegRatio": 174.96
+    "pegRatio": 179.39
   },
   "IRM": {
     "forwardPE": 42.547707,
@@ -1469,15 +1469,15 @@
     "trailingPE": 75.52941,
     "earningsGrowth": 0.464,
     "revenueGrowth": 0.135,
-    "pegRatio": 22.5
+    "pegRatio": 23.18
   },
   "UBER": {
-    "forwardPE": 14.004388,
-    "forwardEps": 4.40362,
-    "trailingPE": 36.27647,
+    "forwardPE": 14.004704,
+    "forwardEps": 4.40352,
+    "trailingPE": 37.1506,
     "earningsGrowth": -0.92,
     "revenueGrowth": 0.096,
-    "pegRatio": 0.73
+    "pegRatio": 0.75
   },
   "DASH": {
     "forwardPE": 23.2531,
@@ -1485,39 +1485,39 @@
     "trailingPE": 73.58506,
     "earningsGrowth": 0.916,
     "revenueGrowth": 0.34,
-    "pegRatio": 3.35
+    "pegRatio": 3.39
   },
   "RCL": {
-    "forwardPE": 15.084936,
-    "forwardEps": 20.51318,
+    "forwardPE": 15.073773,
+    "forwardEps": 20.52837,
     "trailingPE": 18.31006,
     "earningsGrowth": 0.124,
     "revenueGrowth": 0.088,
-    "pegRatio": 0.26
+    "pegRatio": 0.25
   },
   "HLT": {
-    "forwardPE": 34.16626,
-    "forwardEps": 10.4571,
+    "forwardPE": 34.193302,
+    "forwardEps": 10.44883,
     "trailingPE": 48.215927,
     "earningsGrowth": 0.331,
     "revenueGrowth": 0.058,
-    "pegRatio": 0.38
+    "pegRatio": 0.39
   },
   "CCL": {
-    "forwardPE": 9.937852,
-    "forwardEps": 3.07008,
-    "trailingPE": 14.39151,
+    "forwardPE": 9.927084,
+    "forwardEps": 3.07341,
+    "trailingPE": 12.607438,
     "earningsGrowth": -0.394,
     "revenueGrowth": 0.021,
-    "pegRatio": 2.08
+    "pegRatio": 2.04
   },
   "DAL": {
-    "forwardPE": 11.278628,
-    "forwardEps": 7.46988,
+    "forwardPE": 11.309241,
+    "forwardEps": 7.44966,
     "trailingPE": 16.816366,
     "earningsGrowth": -0.47,
     "revenueGrowth": 0.211,
-    "pegRatio": 1.83
+    "pegRatio": 1.87
   },
   "UAL": {
     "forwardPE": 8.705474,
@@ -1525,11 +1525,11 @@
     "trailingPE": 9.916667,
     "earningsGrowth": 0.083,
     "revenueGrowth": 0.174,
-    "pegRatio": 1.2
+    "pegRatio": 1.22
   },
   "NET": {
-    "forwardPE": 212.36343,
-    "forwardEps": 1.86906,
+    "forwardPE": 204.46725,
+    "forwardEps": 1.94124,
     "trailingPE": null,
     "earningsGrowth": null,
     "revenueGrowth": 0.392,
@@ -1557,7 +1557,7 @@
     "trailingPE": 42.342594,
     "earningsGrowth": 0.3,
     "revenueGrowth": 0.175,
-    "pegRatio": 2.13
+    "pegRatio": 2.17
   },
   "HUBS": {
     "forwardPE": 9.63223,
@@ -1568,9 +1568,9 @@
     "pegRatio": 0.05
   },
   "TWLO": {
-    "forwardPE": 25.661749,
-    "forwardEps": 6.86703,
-    "trailingPE": 21.231325,
+    "forwardPE": 25.717325,
+    "forwardEps": 6.85219,
+    "trailingPE": 21.385923,
     "earningsGrowth": 3.348,
     "revenueGrowth": 0.199,
     "pegRatio": 0.01
@@ -1581,23 +1581,23 @@
     "trailingPE": 85.87501,
     "earningsGrowth": -0.708,
     "revenueGrowth": 0.119,
-    "pegRatio": 15.47
+    "pegRatio": 15.58
   },
   "F": {
-    "forwardPE": 6.833786,
-    "forwardEps": 1.86573,
+    "forwardPE": 6.889248,
+    "forwardEps": 1.85071,
     "trailingPE": null,
     "earningsGrowth": -0.167,
     "revenueGrowth": -0.02,
     "pegRatio": null
   },
   "GM": {
-    "forwardPE": 6.204172,
-    "forwardEps": 14.77554,
-    "trailingPE": 20.05908,
+    "forwardPE": 6.157758,
+    "forwardEps": 14.88691,
+    "trailingPE": 19.671675,
     "earningsGrowth": 1.763,
     "revenueGrowth": 0.029,
-    "pegRatio": 1.07
+    "pegRatio": 1.08
   },
   "ADBE": {
     "forwardPE": 6.794186,
@@ -1605,7 +1605,7 @@
     "trailingPE": 11.455938,
     "earningsGrowth": 0.078,
     "revenueGrowth": 0.108,
-    "pegRatio": 0.87
+    "pegRatio": 0.9
   },
   "APP": {
     "forwardPE": 23.373785,
@@ -1616,12 +1616,12 @@
     "pegRatio": 0.12
   },
   "PLTR": {
-    "forwardPE": 81.79497,
-    "forwardEps": 2.5449,
-    "trailingPE": 139.7047,
+    "forwardPE": 81.11763,
+    "forwardEps": 2.56615,
+    "trailingPE": 136.94737,
     "earningsGrowth": 1.444,
     "revenueGrowth": 0.959,
-    "pegRatio": 1.4
+    "pegRatio": 1.41
   },
   "CRWD": {
     "forwardPE": 156.43791,
@@ -1634,10 +1634,10 @@
   "ANET": {
     "forwardPE": 38.66641,
     "forwardEps": 6.06573,
-    "trailingPE": 62.879353,
+    "trailingPE": 61.078125,
     "earningsGrowth": 0.821,
     "revenueGrowth": 0.585,
-    "pegRatio": 1.43
+    "pegRatio": 1.45
   },
   "DDOG": {
     "forwardPE": 61.54765,
@@ -1645,7 +1645,7 @@
     "trailingPE": 269.63013,
     "earningsGrowth": 2.316,
     "revenueGrowth": 0.352,
-    "pegRatio": 6.44
+    "pegRatio": 6.21
   },
   "WDAY": {
     "forwardPE": 12.696491,
@@ -1653,19 +1653,19 @@
     "trailingPE": 33.813763,
     "earningsGrowth": 0.021,
     "revenueGrowth": 0.112,
-    "pegRatio": 0.28
+    "pegRatio": 0.29
   },
   "FTNT": {
-    "forwardPE": 51.8119,
-    "forwardEps": 3.90142,
+    "forwardPE": 51.786156,
+    "forwardEps": 3.90336,
     "trailingPE": 66.05882,
     "earningsGrowth": 0.387,
     "revenueGrowth": 0.205,
-    "pegRatio": 1.78
+    "pegRatio": 1.85
   },
   "ZS": {
-    "forwardPE": 50.87827,
-    "forwardEps": 5.68848,
+    "forwardPE": 50.86736,
+    "forwardEps": 5.6897,
     "trailingPE": null,
     "earningsGrowth": null,
     "revenueGrowth": 0.205,
@@ -1685,20 +1685,20 @@
     "trailingPE": 10.910305,
     "earningsGrowth": -0.038,
     "revenueGrowth": 0.02,
-    "pegRatio": 2.24
+    "pegRatio": 2.31
   },
   "ABNB": {
     "forwardPE": 29.120655,
     "forwardEps": 6.33983,
-    "trailingPE": 34.76836,
+    "trailingPE": 34.637897,
     "earningsGrowth": 0.427,
     "revenueGrowth": 0.189,
-    "pegRatio": 4.0
+    "pegRatio": 3.99
   },
   "TEAM": {
     "forwardPE": 19.215004,
     "forwardEps": 6.69685,
-    "trailingPE": 402.125,
+    "trailingPE": 389.93936,
     "earningsGrowth": null,
     "revenueGrowth": 0.237,
     "pegRatio": null
@@ -1709,23 +1709,23 @@
     "trailingPE": 22.544117,
     "earningsGrowth": -0.652,
     "revenueGrowth": -0.005,
-    "pegRatio": 5.68
+    "pegRatio": 5.69
   },
   "OKTA": {
-    "forwardPE": 51.738457,
-    "forwardEps": 4.45452,
-    "trailingPE": 125.25543,
+    "forwardPE": 52.603107,
+    "forwardEps": 4.3813,
+    "trailingPE": 102.88839,
     "earningsGrowth": 1.792,
     "revenueGrowth": 0.124,
-    "pegRatio": 1.19
+    "pegRatio": 1.23
   },
   "TMUS": {
-    "forwardPE": 12.0284195,
-    "forwardEps": 14.37346,
-    "trailingPE": 17.033499,
+    "forwardPE": 12.15527,
+    "forwardEps": 14.22346,
+    "trailingPE": 16.67213,
     "earningsGrowth": 0.336,
     "revenueGrowth": 0.074,
-    "pegRatio": 0.52
+    "pegRatio": 0.53
   },
   "NDAQ": {
     "forwardPE": 24.330185,
@@ -1733,7 +1733,7 @@
     "trailingPE": 31.450819,
     "earningsGrowth": 0.315,
     "revenueGrowth": 0.126,
-    "pegRatio": 3.11
+    "pegRatio": 3.19
   },
   "FISV": {
     "forwardPE": 6.3828797,
@@ -1746,10 +1746,10 @@
   "SMCI": {
     "forwardPE": 3.9855669,
     "forwardEps": 6.94506,
-    "trailingPE": 5.839663,
+    "trailingPE": 6.030501,
     "earningsGrowth": 5.813,
     "revenueGrowth": 2.975,
-    "pegRatio": 0.06
+    "pegRatio": 0.07
   },
   "NTAP": {
     "forwardPE": 16.333948,
@@ -1757,7 +1757,7 @@
     "trailingPE": 26.298468,
     "earningsGrowth": 0.503,
     "revenueGrowth": 0.349,
-    "pegRatio": 1.85
+    "pegRatio": 1.92
   },
   "PSTG": {
     "forwardPE": null,
@@ -1770,10 +1770,10 @@
   "DHR": {
     "forwardPE": 25.707138,
     "forwardEps": 9.31609,
-    "trailingPE": 39.519802,
+    "trailingPE": 39.650665,
     "earningsGrowth": 0.378,
     "revenueGrowth": 0.083,
-    "pegRatio": 69.74
+    "pegRatio": 70.03
   },
   "BDX": {
     "forwardPE": 14.869641,
@@ -1781,11 +1781,11 @@
     "trailingPE": 41.978264,
     "earningsGrowth": 0.486,
     "revenueGrowth": 0.054,
-    "pegRatio": 6.8
+    "pegRatio": 6.97
   },
   "HUM": {
-    "forwardPE": 21.151064,
-    "forwardEps": 20.57154,
+    "forwardPE": 21.052393,
+    "forwardEps": 20.66796,
     "trailingPE": 42.449753,
     "earningsGrowth": -0.179,
     "revenueGrowth": 0.261,
@@ -1797,7 +1797,7 @@
     "trailingPE": 22.150274,
     "earningsGrowth": 0.232,
     "revenueGrowth": 0.059,
-    "pegRatio": 0.83
+    "pegRatio": 0.84
   },
   "DXCM": {
     "forwardPE": 25.986597,
@@ -1805,7 +1805,7 @@
     "trailingPE": 32.13386,
     "earningsGrowth": 0.026,
     "revenueGrowth": 0.112,
-    "pegRatio": 2.66
+    "pegRatio": 2.7
   },
   "BIIB": {
     "forwardPE": 18.72451,
@@ -1813,15 +1813,15 @@
     "trailingPE": 131.78787,
     "earningsGrowth": null,
     "revenueGrowth": 0.106,
-    "pegRatio": 4.06
+    "pegRatio": 4.15
   },
   "IDXX": {
-    "forwardPE": 43.369526,
-    "forwardEps": 16.88144,
+    "forwardPE": 43.3401,
+    "forwardEps": 16.8929,
     "trailingPE": 49.33558,
     "earningsGrowth": 0.179,
     "revenueGrowth": 0.099,
-    "pegRatio": 4.32
+    "pegRatio": 4.4
   },
   "GEHC": {
     "forwardPE": 14.4903,
@@ -1829,15 +1829,15 @@
     "trailingPE": 16.835094,
     "earningsGrowth": 0.39,
     "revenueGrowth": 0.072,
-    "pegRatio": 26.98
+    "pegRatio": 27.61
   },
   "MTD": {
-    "forwardPE": 31.80024,
-    "forwardEps": 53.2235,
-    "trailingPE": 36.390457,
+    "forwardPE": 31.813803,
+    "forwardEps": 53.20081,
+    "trailingPE": 36.60294,
     "earningsGrowth": 0.163,
     "revenueGrowth": 0.063,
-    "pegRatio": 4.77
+    "pegRatio": 4.79
   },
   "HOLX": {
     "forwardPE": null,
@@ -1850,10 +1850,10 @@
   "AMP": {
     "forwardPE": 9.430046,
     "forwardEps": 51.42923,
-    "trailingPE": 10.837543,
+    "trailingPE": 10.922973,
     "earningsGrowth": 0.32,
     "revenueGrowth": 0.061,
-    "pegRatio": 0.56
+    "pegRatio": 0.57
   },
   "TROW": {
     "forwardPE": 9.655294,
@@ -1861,7 +1861,7 @@
     "trailingPE": 9.62753,
     "earningsGrowth": -0.028,
     "revenueGrowth": 0.059,
-    "pegRatio": 15.3
+    "pegRatio": 15.48
   },
   "SYF": {
     "forwardPE": 6.1196265,
@@ -1869,7 +1869,7 @@
     "trailingPE": 6.692067,
     "earningsGrowth": -0.063,
     "revenueGrowth": -0.047,
-    "pegRatio": 1.04
+    "pegRatio": 1.07
   },
   "CBOE": {
     "forwardPE": 23.820019,
@@ -1877,7 +1877,7 @@
     "trailingPE": 26.574377,
     "earningsGrowth": 0.432,
     "revenueGrowth": 0.19,
-    "pegRatio": 0.96
+    "pegRatio": 0.97
   },
   "MTB": {
     "forwardPE": 9.112933,
@@ -1885,23 +1885,23 @@
     "trailingPE": 10.035006,
     "earningsGrowth": 0.046,
     "revenueGrowth": 0.005,
-    "pegRatio": 1.5
+    "pegRatio": 1.54
   },
   "CFG": {
-    "forwardPE": 8.615443,
-    "forwardEps": 6.49067,
-    "trailingPE": 11.342799,
+    "forwardPE": 8.611543,
+    "forwardEps": 6.49361,
+    "trailingPE": 11.251509,
     "earningsGrowth": 0.343,
     "revenueGrowth": 0.119,
-    "pegRatio": 22.83
+    "pegRatio": 23.23
   },
   "HBAN": {
-    "forwardPE": 7.7754,
-    "forwardEps": 1.74782,
-    "trailingPE": 11.139344,
+    "forwardPE": 7.7820787,
+    "forwardEps": 1.74632,
+    "trailingPE": 11.231404,
     "earningsGrowth": -0.195,
     "revenueGrowth": 0.322,
-    "pegRatio": 1.74
+    "pegRatio": 1.78
   },
   "BR": {
     "forwardPE": 16.923435,
@@ -1909,7 +1909,7 @@
     "trailingPE": 21.960135,
     "earningsGrowth": -0.407,
     "revenueGrowth": 0.05,
-    "pegRatio": 1.51
+    "pegRatio": 1.55
   },
   "FIS": {
     "forwardPE": 4.6808558,
@@ -1920,25 +1920,25 @@
     "pegRatio": 0.05
   },
   "GPN": {
-    "forwardPE": 5.5800977,
-    "forwardEps": 16.18789,
+    "forwardPE": 5.5702667,
+    "forwardEps": 16.21646,
     "trailingPE": 161.30357,
     "earningsGrowth": -0.599,
     "revenueGrowth": 0.637,
-    "pegRatio": 40.99
+    "pegRatio": 42.15
   },
   "CMG": {
-    "forwardPE": 28.099272,
-    "forwardEps": 1.32281,
+    "forwardPE": 28.01287,
+    "forwardEps": 1.32689,
     "trailingPE": 34.738316,
     "earningsGrowth": -0.062,
     "revenueGrowth": 0.096,
-    "pegRatio": 2.04
+    "pegRatio": 2.11
   },
   "ULTA": {
-    "forwardPE": 19.056248,
-    "forwardEps": 32.13959,
-    "trailingPE": 22.319971,
+    "forwardPE": 18.892595,
+    "forwardEps": 32.41799,
+    "trailingPE": 21.703049,
     "earningsGrowth": 0.148,
     "revenueGrowth": 0.078,
     "pegRatio": 1.73
@@ -1946,15 +1946,15 @@
   "YUM": {
     "forwardPE": 24.998028,
     "forwardEps": 6.71573,
-    "trailingPE": 13.516909,
+    "trailingPE": 13.527801,
     "earningsGrowth": 3.199,
     "revenueGrowth": 0.038,
-    "pegRatio": 0.68
+    "pegRatio": 0.71
   },
   "DECK": {
     "forwardPE": 9.3498335,
     "forwardEps": 8.16806,
-    "trailingPE": 9.944011,
+    "trailingPE": 10.169107,
     "earningsGrowth": 0.27,
     "revenueGrowth": 0.035,
     "pegRatio": 0.42
@@ -1965,7 +1965,7 @@
     "trailingPE": 17.411997,
     "earningsGrowth": 0.214,
     "revenueGrowth": 0.058,
-    "pegRatio": 2.01
+    "pegRatio": 1.96
   },
   "EXPE": {
     "forwardPE": 9.476563,
@@ -1984,12 +1984,12 @@
     "pegRatio": 0.81
   },
   "LVS": {
-    "forwardPE": 11.940679,
-    "forwardEps": 3.06599,
-    "trailingPE": 15.004098,
+    "forwardPE": 12.558702,
+    "forwardEps": 2.91511,
+    "trailingPE": 15.254167,
     "earningsGrowth": -0.22,
     "revenueGrowth": -0.035,
-    "pegRatio": 0.38
+    "pegRatio": 0.39
   },
   "RL": {
     "forwardPE": 17.962208,
@@ -2005,12 +2005,12 @@
     "trailingPE": 3.7430942,
     "earningsGrowth": -0.489,
     "revenueGrowth": -0.011,
-    "pegRatio": 10.32
+    "pegRatio": 10.05
   },
   "STZ": {
     "forwardPE": 11.04364,
     "forwardEps": 12.12372,
-    "trailingPE": 12.01885,
+    "trailingPE": 11.986571,
     "earningsGrowth": 0.253,
     "revenueGrowth": 0.061,
     "pegRatio": 0.49
@@ -2029,7 +2029,7 @@
     "trailingPE": 33.972393,
     "earningsGrowth": 0.187,
     "revenueGrowth": 0.01,
-    "pegRatio": 66.04
+    "pegRatio": 66.29
   },
   "CAG": {
     "forwardPE": 9.150485,
@@ -2040,12 +2040,12 @@
     "pegRatio": null
   },
   "HRL": {
-    "forwardPE": 11.905291,
-    "forwardEps": 1.57325,
+    "forwardPE": 11.963923,
+    "forwardEps": 1.56554,
     "trailingPE": 30.209677,
     "earningsGrowth": null,
     "revenueGrowth": -0.026,
-    "pegRatio": 3.48
+    "pegRatio": 3.54
   },
   "TT": {
     "forwardPE": 22.423925,
@@ -2069,15 +2069,15 @@
     "trailingPE": 17.746267,
     "earningsGrowth": 0.137,
     "revenueGrowth": 0.061,
-    "pegRatio": 2.31
+    "pegRatio": 2.37
   },
   "ROK": {
-    "forwardPE": 24.174072,
-    "forwardEps": 16.72577,
-    "trailingPE": 32.294727,
+    "forwardPE": 24.183487,
+    "forwardEps": 16.71926,
+    "trailingPE": 32.24322,
     "earningsGrowth": 1.52,
     "revenueGrowth": 0.007,
-    "pegRatio": 19.77
+    "pegRatio": 20.08
   },
   "IR": {
     "forwardPE": 21.649532,
@@ -2093,15 +2093,15 @@
     "trailingPE": 31.69554,
     "earningsGrowth": 0.376,
     "revenueGrowth": 0.063,
-    "pegRatio": 2.36
+    "pegRatio": 2.42
   },
   "RSG": {
-    "forwardPE": 31.053486,
-    "forwardEps": 8.00039,
+    "forwardPE": 31.05993,
+    "forwardEps": 7.99873,
     "trailingPE": 34.409973,
     "earningsGrowth": 0.097,
     "revenueGrowth": 0.082,
-    "pegRatio": 2.44
+    "pegRatio": 2.5
   },
   "PWR": {
     "forwardPE": 30.743784,
@@ -2109,15 +2109,15 @@
     "trailingPE": 60.43891,
     "earningsGrowth": 1.031,
     "revenueGrowth": 0.574,
-    "pegRatio": 2.53
+    "pegRatio": 2.55
   },
   "XYL": {
-    "forwardPE": 16.96547,
-    "forwardEps": 5.8065,
+    "forwardPE": 17.011349,
+    "forwardEps": 5.79084,
     "trailingPE": 21.842571,
     "earningsGrowth": 0.344,
     "revenueGrowth": -0.03,
-    "pegRatio": 1.76
+    "pegRatio": 1.81
   },
   "HUBB": {
     "forwardPE": 19.287924,
@@ -2125,7 +2125,7 @@
     "trailingPE": 26.089151,
     "earningsGrowth": 0.036,
     "revenueGrowth": 0.246,
-    "pegRatio": 1.17
+    "pegRatio": 1.18
   },
   "SHW": {
     "forwardPE": 26.392466,
@@ -2133,7 +2133,7 @@
     "trailingPE": 31.907084,
     "earningsGrowth": 0.009,
     "revenueGrowth": 0.079,
-    "pegRatio": 3.78
+    "pegRatio": 3.86
   },
   "FCX": {
     "forwardPE": 12.589694,
@@ -2141,43 +2141,43 @@
     "trailingPE": 21.5042,
     "earningsGrowth": 0.761,
     "revenueGrowth": 0.082,
-    "pegRatio": 17.66
+    "pegRatio": 17.54
   },
   "NEM": {
-    "forwardPE": 10.9369955,
-    "forwardEps": 9.93783,
+    "forwardPE": 10.925815,
+    "forwardEps": 9.948,
     "trailingPE": 12.609049,
     "earningsGrowth": 0.407,
     "revenueGrowth": 0.152,
-    "pegRatio": 0.43
+    "pegRatio": 0.44
   },
   "NUE": {
-    "forwardPE": 10.956187,
-    "forwardEps": 25.16934,
-    "trailingPE": 17.564333,
+    "forwardPE": 11.399102,
+    "forwardEps": 24.19138,
+    "trailingPE": 17.745174,
     "earningsGrowth": 1.205,
     "revenueGrowth": 0.32,
-    "pegRatio": 3.76
+    "pegRatio": 3.9
   },
   "STLD": {
-    "forwardPE": 9.041671,
-    "forwardEps": 24.63704,
-    "trailingPE": 16.525223,
+    "forwardPE": 9.332537,
+    "forwardEps": 23.86918,
+    "trailingPE": 16.451994,
     "earningsGrowth": 0.92,
     "revenueGrowth": 0.348,
-    "pegRatio": 3.8
+    "pegRatio": 3.93
   },
   "CF": {
     "forwardPE": 9.190792,
     "forwardEps": 12.04684,
-    "trailingPE": 7.8081803,
+    "trailingPE": 7.8524823,
     "earningsGrowth": 0.311,
     "revenueGrowth": 0.121,
     "pegRatio": 0.13
   },
   "MOS": {
-    "forwardPE": 19.821062,
-    "forwardEps": 1.13112,
+    "forwardPE": 18.33437,
+    "forwardEps": 1.22284,
     "trailingPE": null,
     "earningsGrowth": null,
     "revenueGrowth": -0.102,
@@ -2189,12 +2189,12 @@
     "trailingPE": 28.7164,
     "earningsGrowth": 0.167,
     "revenueGrowth": 0.125,
-    "pegRatio": 42.95
+    "pegRatio": 43.92
   },
   "BKR": {
-    "forwardPE": 17.198982,
-    "forwardEps": 2.83854,
-    "trailingPE": 16.273333,
+    "forwardPE": 17.403393,
+    "forwardEps": 2.8052,
+    "trailingPE": 16.776632,
     "earningsGrowth": -0.328,
     "revenueGrowth": 0.145,
     "pegRatio": 0.47
@@ -2202,10 +2202,10 @@
   "OKE": {
     "forwardPE": 15.504154,
     "forwardEps": 6.12094,
-    "trailingPE": 14.736025,
+    "trailingPE": 14.488549,
     "earningsGrowth": 0.43,
     "revenueGrowth": 0.443,
-    "pegRatio": 0.95
+    "pegRatio": 0.99
   },
   "KMI": {
     "forwardPE": 22.52899,
@@ -2213,15 +2213,15 @@
     "trailingPE": 21.024693,
     "earningsGrowth": 0.216,
     "revenueGrowth": 0.093,
-    "pegRatio": 1.27
+    "pegRatio": 1.31
   },
   "WMB": {
-    "forwardPE": 29.432592,
-    "forwardEps": 2.54174,
-    "trailingPE": 28.773077,
+    "forwardPE": 29.585306,
+    "forwardEps": 2.52862,
+    "trailingPE": 29.452755,
     "earningsGrowth": 0.059,
     "revenueGrowth": 0.123,
-    "pegRatio": 1.14
+    "pegRatio": 1.16
   },
   "LNG": {
     "forwardPE": 13.674967,
@@ -2234,15 +2234,15 @@
   "APA": {
     "forwardPE": 7.408272,
     "forwardEps": 5.65719,
-    "trailingPE": 6.814634,
+    "trailingPE": 6.620853,
     "earningsGrowth": 2.509,
     "revenueGrowth": 0.315,
-    "pegRatio": 0.21
+    "pegRatio": 0.22
   },
   "EIX": {
-    "forwardPE": 9.984724,
-    "forwardEps": 6.49392,
-    "trailingPE": 6.9052176,
+    "forwardPE": 9.990631,
+    "forwardEps": 6.49008,
+    "trailingPE": 6.8905416,
     "earningsGrowth": -0.134,
     "revenueGrowth": -0.15,
     "pegRatio": 0.19
@@ -2253,11 +2253,11 @@
     "trailingPE": 22.125605,
     "earningsGrowth": 0.263,
     "revenueGrowth": 0.099,
-    "pegRatio": 10.57
+    "pegRatio": 10.78
   },
   "NRG": {
-    "forwardPE": 11.654416,
-    "forwardEps": 9.39129,
+    "forwardPE": 11.316755,
+    "forwardEps": 9.6715,
     "trailingPE": 19.134615,
     "earningsGrowth": 2.754,
     "revenueGrowth": 0.24,
@@ -2269,7 +2269,7 @@
     "trailingPE": 19.083479,
     "earningsGrowth": 0.03,
     "revenueGrowth": 0.067,
-    "pegRatio": 2.19
+    "pegRatio": 2.24
   },
   "ETR": {
     "forwardPE": 20.878162,
@@ -2277,7 +2277,7 @@
     "trailingPE": 24.423342,
     "earningsGrowth": 0.294,
     "revenueGrowth": 0.145,
-    "pegRatio": 3.3
+    "pegRatio": 3.4
   },
   "VTR": {
     "forwardPE": 147.8254,
@@ -2285,7 +2285,7 @@
     "trailingPE": 179.09616,
     "earningsGrowth": -0.091,
     "revenueGrowth": 0.215,
-    "pegRatio": 37.26
+    "pegRatio": 38.42
   },
   "KIM": {
     "forwardPE": 28.240496,
@@ -2293,7 +2293,7 @@
     "trailingPE": 23.401869,
     "earningsGrowth": 1.137,
     "revenueGrowth": 0.019,
-    "pegRatio": 1.56
+    "pegRatio": 1.6
   },
   "ARE": {
     "forwardPE": -36.844036,
@@ -2304,12 +2304,12 @@
     "pegRatio": null
   },
   "CBRE": {
-    "forwardPE": 15.735606,
-    "forwardEps": 8.88431,
+    "forwardPE": 15.68082,
+    "forwardEps": 8.91535,
     "trailingPE": 29.93576,
     "earningsGrowth": 0.256,
     "revenueGrowth": 0.127,
-    "pegRatio": 16.93
+    "pegRatio": 17.49
   },
   "NNN": {
     "forwardPE": 19.874561,
@@ -2317,7 +2317,7 @@
     "trailingPE": 19.9378,
     "earningsGrowth": 0.118,
     "revenueGrowth": 0.085,
-    "pegRatio": 2.68
+    "pegRatio": 2.73
   },
   "WBD": {
     "forwardPE": -1238.0,
@@ -2328,8 +2328,8 @@
     "pegRatio": 55.18
   },
   "MRNA": {
-    "forwardPE": -59.88928,
-    "forwardEps": -4.18873,
+    "forwardPE": -61.90971,
+    "forwardEps": -4.05203,
     "trailingPE": null,
     "earningsGrowth": null,
     "revenueGrowth": 0.292,
@@ -2341,7 +2341,7 @@
     "trailingPE": 32.47761,
     "earningsGrowth": -0.652,
     "revenueGrowth": -0.285,
-    "pegRatio": 3.37
+    "pegRatio": 3.35
   },
   "FSLR": {
     "forwardPE": 6.4834995,
@@ -2352,8 +2352,8 @@
     "pegRatio": 0.27
   },
   "CEG": {
-    "forwardPE": 20.975098,
-    "forwardEps": 13.38039,
+    "forwardPE": 20.972073,
+    "forwardEps": 13.38232,
     "trailingPE": 22.560692,
     "earningsGrowth": 0.745,
     "revenueGrowth": 0.454,
@@ -2384,19 +2384,19 @@
     "pegRatio": null
   },
   "LYFT": {
-    "forwardPE": 8.289594,
-    "forwardEps": 1.95667,
-    "trailingPE": 2.4065282,
+    "forwardPE": 7.8967867,
+    "forwardEps": 2.054,
+    "trailingPE": 2.5828023,
     "earningsGrowth": null,
     "revenueGrowth": 0.081,
     "pegRatio": 0.0
   },
   "TDG": {
-    "forwardPE": 23.068531,
-    "forwardEps": 56.2797,
+    "forwardPE": 23.179123,
+    "forwardEps": 56.01118,
     "trailingPE": 36.561253,
     "earningsGrowth": 0.336,
     "revenueGrowth": 0.226,
-    "pegRatio": 1.29
+    "pegRatio": 1.31
   }
 }
